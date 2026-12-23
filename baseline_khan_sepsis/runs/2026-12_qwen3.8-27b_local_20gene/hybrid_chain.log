@@ -1,0 +1,709 @@
+=== chain started 2026-12-23T10:25:48Z ===
+=== chain started 2026-12-23T10:26:20Z ===
+vector database MD5 OK (e5d4d3bcd43f22ec0563aa7d0eec2045)
+Using Python 3.13.18 environment at: venv
+Resolved 76 packages in 3.36s
+Downloading cryptography (4.7MiB)
+Downloading llama-index-core (11.4MiB)
+ Downloaded cryptography
+ Downloaded llama-index-core
+Prepared 14 packages in 2.10s
+Uninstalled 4 packages in 13ms
+Installed 14 packages in 4ms
+ + azure-core==1.41.0
+ + azure-identity==1.27.1
+ + cffi==2.1.1
+ + cryptography==51.0.1
+ - llama-index-core==0.12.43
+ + llama-index-core==0.14.26
+ - llama-index-instrumentation==0.2.0
+ + llama-index-instrumentation==0.6.0
+ + llama-index-llms-azure-openai==0.7.0
+ - llama-index-llms-openai==0.4.7
+ + llama-index-llms-openai==0.9.1
+ - llama-index-workflows==0.2.2
+ + llama-index-workflows==2.26.1
+ + msal==1.40.0
+ + msal-extensions==1.3.1
+ + pycparser==3.12
+ + pyjwt==2.15.1
+ + tinytag==2.3.4
+=== pass A 2026-12-23T10:34:30Z ===
+pass A: 160 naive rows; 0 result files already present
+INFO:sentence_transformers.base.model:No modules.json found for allenai/specter2_base, initializing a new SentenceTransformer model.
+WARNING:sentence_transformers.util.decorators:The Transformer `cache_dir` argument is deprecated. Please pass `cache_dir` via `model_kwargs`, `processor_kwargs`, and/or `config_kwargs` instead.
+INFO:sentence_transformers.base.model:No modules.json found for cross-encoder/ms-marco-MiniLM-L-2-v2, initializing a new CrossEncoder model.
+LLM is explicitly disabled. Using MockLLM.
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.07it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.06it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/ADAM10_sepsis_biomarker_blood.pkl
+[A 1/160] ADAM10 sepsis_biomarker_blood: ok 36.4s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.05it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.04it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/ADAM10_sepsis_biomarker_clinic.pkl
+[A 2/160] ADAM10 sepsis_biomarker_clinic: ok 16.1s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.75it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.74it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/ADAM10_sepsis_circulating_leukocytes_immune.pkl
+[A 3/160] ADAM10 sepsis_circulating leukocytes immune: ok 16.2s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.19it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.18it/s]
+=== restart after pinning llama-index 0.12.43 2026-12-23T10:36:56Z ===
+=== chain started 2026-12-23T10:36:56Z ===
+vector database MD5 OK (e5d4d3bcd43f22ec0563aa7d0eec2045)
+Using Python 3.13.18 environment at: venv
+Checked 1 package in 2ms
+Using Python 3.13.18 environment at: venv
+=== pass A 2026-12-23T10:37:01Z ===
+/home/i257611/Rayyan_Thesis/baseline_khan_sepsis/venv/lib/python3.13/site-packages/pydantic/_internal/_generate_schema.py:2422: UnsupportedFieldAttributeWarning: The 'validate_default' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'validate_default' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+pass A: 160 naive rows; 0 result files already present
+INFO:sentence_transformers.base.model:No modules.json found for allenai/specter2_base, initializing a new SentenceTransformer model.
+WARNING:sentence_transformers.util.decorators:The Transformer `cache_dir` argument is deprecated. Please pass `cache_dir` via `model_kwargs`, `processor_kwargs`, and/or `config_kwargs` instead.
+INFO:sentence_transformers.base.model:No modules.json found for cross-encoder/ms-marco-MiniLM-L-2-v2, initializing a new CrossEncoder model.
+LLM is explicitly disabled. Using MockLLM.
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.21it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.20it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/ADAM10_sepsis_biomarker_blood.pkl
+[A 1/160] ADAM10 sepsis_biomarker_blood: ok 31.1s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.15it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.13it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/ADAM10_sepsis_biomarker_clinic.pkl
+[A 2/160] ADAM10 sepsis_biomarker_clinic: ok 17.1s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.86it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.85it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/ADAM10_sepsis_circulating_leukocytes_immune.pkl
+[A 3/160] ADAM10 sepsis_circulating leukocytes immune: ok 19.0s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.73it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.72it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/ADAM10_sepsis_drug.pkl
+[A 4/160] ADAM10 sepsis_drug: ok 16.9s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.21it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.19it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/ADAM10_sepsis_immune.pkl
+[A 5/160] ADAM10 sepsis_immune: ok 17.1s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.59it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.57it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/ADAM10_sepsis_organ.pkl
+[A 6/160] ADAM10 sepsis_organ: ok 19.8s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.45it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.44it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/ADAM10_sepsis_pathogenesis.pkl
+[A 7/160] ADAM10 sepsis_pathogenesis: ok 20.8s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.60it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.59it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/ADAM10_sepsis_therapeutic.pkl
+[A 8/160] ADAM10 sepsis_therapeutic: ok 39.8s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 11.31it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD24_sepsis_biomarker_blood.pkl
+[A 9/160] CD24 sepsis_biomarker_blood: ok 15.6s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.00it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.98it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD24_sepsis_biomarker_clinic.pkl
+[A 10/160] CD24 sepsis_biomarker_clinic: ok 16.5s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.85it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.84it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD24_sepsis_circulating_leukocytes_immune.pkl
+[A 11/160] CD24 sepsis_circulating leukocytes immune: ok 18.3s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 15.77it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD24_sepsis_drug.pkl
+[A 12/160] CD24 sepsis_drug: ok 13.6s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 14.95it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD24_sepsis_immune.pkl
+[A 13/160] CD24 sepsis_immune: ok 17.5s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 10.12it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD24_sepsis_organ.pkl
+[A 14/160] CD24 sepsis_organ: ok 17.5s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 18.87it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD24_sepsis_pathogenesis.pkl
+[A 15/160] CD24 sepsis_pathogenesis: ok 17.0s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.49it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.48it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD24_sepsis_therapeutic.pkl
+[A 16/160] CD24 sepsis_therapeutic: ok 15.8s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.93it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.92it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD59_sepsis_biomarker_blood.pkl
+[A 17/160] CD59 sepsis_biomarker_blood: ok 17.6s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.52it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.51it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD59_sepsis_biomarker_clinic.pkl
+[A 18/160] CD59 sepsis_biomarker_clinic: ok 16.0s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.37it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.36it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD59_sepsis_circulating_leukocytes_immune.pkl
+[A 19/160] CD59 sepsis_circulating leukocytes immune: ok 19.5s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 14.97it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD59_sepsis_drug.pkl
+[A 20/160] CD59 sepsis_drug: ok 14.8s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.32it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.30it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD59_sepsis_immune.pkl
+[A 21/160] CD59 sepsis_immune: ok 18.8s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.43it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.42it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD59_sepsis_organ.pkl
+[A 22/160] CD59 sepsis_organ: ok 17.8s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.44it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.42it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD59_sepsis_pathogenesis.pkl
+[A 23/160] CD59 sepsis_pathogenesis: ok 19.8s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.32it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.31it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD59_sepsis_therapeutic.pkl
+[A 24/160] CD59 sepsis_therapeutic: ok 16.2s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.00it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.99it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD83_sepsis_biomarker_blood.pkl
+[A 25/160] CD83 sepsis_biomarker_blood: ok 15.6s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.18it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.17it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD83_sepsis_biomarker_clinic.pkl
+[A 26/160] CD83 sepsis_biomarker_clinic: ok 15.3s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.51it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.50it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD83_sepsis_circulating_leukocytes_immune.pkl
+[A 27/160] CD83 sepsis_circulating leukocytes immune: ok 20.4s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 14.68it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD83_sepsis_drug.pkl
+[A 28/160] CD83 sepsis_drug: ok 17.3s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 11.31it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD83_sepsis_immune.pkl
+[A 29/160] CD83 sepsis_immune: ok 17.0s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.68it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.67it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD83_sepsis_organ.pkl
+[A 30/160] CD83 sepsis_organ: ok 18.9s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 16.62it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD83_sepsis_pathogenesis.pkl
+[A 31/160] CD83 sepsis_pathogenesis: ok 21.3s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.08it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.07it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CD83_sepsis_therapeutic.pkl
+[A 32/160] CD83 sepsis_therapeutic: ok 14.2s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 14.15it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CEACAM1_sepsis_biomarker_blood.pkl
+[A 33/160] CEACAM1 sepsis_biomarker_blood: ok 19.9s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 19.17it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CEACAM1_sepsis_biomarker_clinic.pkl
+[A 34/160] CEACAM1 sepsis_biomarker_clinic: ok 12.7s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 11.71it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CEACAM1_sepsis_circulating_leukocytes_immune.pkl
+[A 35/160] CEACAM1 sepsis_circulating leukocytes immune: ok 19.9s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 15.45it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CEACAM1_sepsis_drug.pkl
+[A 36/160] CEACAM1 sepsis_drug: ok 13.8s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 11.90it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CEACAM1_sepsis_immune.pkl
+[A 37/160] CEACAM1 sepsis_immune: ok 20.2s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 28.20it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CEACAM1_sepsis_organ.pkl
+[A 38/160] CEACAM1 sepsis_organ: ok 16.7s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.13it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.13it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CEACAM1_sepsis_pathogenesis.pkl
+[A 39/160] CEACAM1 sepsis_pathogenesis: ok 28.8s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.64it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.64it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CEACAM1_sepsis_therapeutic.pkl
+[A 40/160] CEACAM1 sepsis_therapeutic: ok 18.2s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 14.68it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CHUK_sepsis_biomarker_blood.pkl
+[A 41/160] CHUK sepsis_biomarker_blood: ok 17.9s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 14.94it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CHUK_sepsis_biomarker_clinic.pkl
+[A 42/160] CHUK sepsis_biomarker_clinic: ok 15.9s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 23.84it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CHUK_sepsis_circulating_leukocytes_immune.pkl
+[A 43/160] CHUK sepsis_circulating leukocytes immune: ok 17.3s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 19.20it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CHUK_sepsis_drug.pkl
+[A 44/160] CHUK sepsis_drug: ok 15.2s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 18.20it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CHUK_sepsis_immune.pkl
+[A 45/160] CHUK sepsis_immune: ok 14.8s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 15.58it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CHUK_sepsis_organ.pkl
+[A 46/160] CHUK sepsis_organ: ok 14.0s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 16.07it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CHUK_sepsis_pathogenesis.pkl
+[A 47/160] CHUK sepsis_pathogenesis: ok 15.0s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 13.98it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/CHUK_sepsis_therapeutic.pkl
+[A 48/160] CHUK sepsis_therapeutic: ok 15.6s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 12.36it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/HAMP_sepsis_biomarker_blood.pkl
+[A 49/160] HAMP sepsis_biomarker_blood: ok 33.1s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 10.77it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/HAMP_sepsis_biomarker_clinic.pkl
+[A 50/160] HAMP sepsis_biomarker_clinic: ok 15.8s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 31.02it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/HAMP_sepsis_circulating_leukocytes_immune.pkl
+[A 51/160] HAMP sepsis_circulating leukocytes immune: ok 18.6s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 15.58it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/HAMP_sepsis_drug.pkl
+[A 52/160] HAMP sepsis_drug: ok 13.5s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 33.40it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/HAMP_sepsis_immune.pkl
+[A 53/160] HAMP sepsis_immune: ok 16.0s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 15.16it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/HAMP_sepsis_organ.pkl
+[A 54/160] HAMP sepsis_organ: ok 17.3s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 19.66it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/HAMP_sepsis_pathogenesis.pkl
+[A 55/160] HAMP sepsis_pathogenesis: ok 19.2s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 11.08it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/HAMP_sepsis_therapeutic.pkl
+[A 56/160] HAMP sepsis_therapeutic: ok 13.9s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.78it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.77it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/HLA-DQB1_sepsis_biomarker_blood.pkl
+[A 57/160] HLA-DQB1 sepsis_biomarker_blood: ok 16.3s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.28it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.27it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/HLA-DQB1_sepsis_biomarker_clinic.pkl
+[A 58/160] HLA-DQB1 sepsis_biomarker_clinic: ok 19.1s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 11.97it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/HLA-DQB1_sepsis_circulating_leukocytes_immune.pkl
+[A 59/160] HLA-DQB1 sepsis_circulating leukocytes immune: ok 17.8s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.53it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.52it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/HLA-DQB1_sepsis_drug.pkl
+[A 60/160] HLA-DQB1 sepsis_drug: ok 15.2s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.22it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.20it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/HLA-DQB1_sepsis_immune.pkl
+[A 61/160] HLA-DQB1 sepsis_immune: ok 19.5s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.99it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.98it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/HLA-DQB1_sepsis_organ.pkl
+[A 62/160] HLA-DQB1 sepsis_organ: ok 19.9s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.96it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.94it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/HLA-DQB1_sepsis_pathogenesis.pkl
+[A 63/160] HLA-DQB1 sepsis_pathogenesis: ok 18.6s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.30it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.29it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/HLA-DQB1_sepsis_therapeutic.pkl
+[A 64/160] HLA-DQB1 sepsis_therapeutic: ok 16.1s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 28.08it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/IL1R2_sepsis_biomarker_blood.pkl
+[A 65/160] IL1R2 sepsis_biomarker_blood: ok 18.6s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 10.40it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/IL1R2_sepsis_biomarker_clinic.pkl
+[A 66/160] IL1R2 sepsis_biomarker_clinic: ok 15.9s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.31it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.30it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/IL1R2_sepsis_circulating_leukocytes_immune.pkl
+[A 67/160] IL1R2 sepsis_circulating leukocytes immune: ok 33.6s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 12.24it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/IL1R2_sepsis_drug.pkl
+[A 68/160] IL1R2 sepsis_drug: ok 22.4s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.42it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.42it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/IL1R2_sepsis_immune.pkl
+[A 69/160] IL1R2 sepsis_immune: ok 36.3s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.40it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.40it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/IL1R2_sepsis_organ.pkl
+[A 70/160] IL1R2 sepsis_organ: ok 19.6s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.27it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.26it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/IL1R2_sepsis_pathogenesis.pkl
+[A 71/160] IL1R2 sepsis_pathogenesis: ok 20.3s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.18it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.17it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/IL1R2_sepsis_therapeutic.pkl
+[A 72/160] IL1R2 sepsis_therapeutic: ok 39.5s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 14.75it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/ITGB2_sepsis_biomarker_blood.pkl
+[A 73/160] ITGB2 sepsis_biomarker_blood: ok 16.7s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 15.94it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/ITGB2_sepsis_biomarker_clinic.pkl
+[A 74/160] ITGB2 sepsis_biomarker_clinic: ok 16.9s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 11.56it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/ITGB2_sepsis_circulating_leukocytes_immune.pkl
+[A 75/160] ITGB2 sepsis_circulating leukocytes immune: ok 20.3s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 17.70it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/ITGB2_sepsis_drug.pkl
+[A 76/160] ITGB2 sepsis_drug: ok 16.1s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 18.43it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/ITGB2_sepsis_immune.pkl
+[A 77/160] ITGB2 sepsis_immune: ok 19.2s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 19.86it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/ITGB2_sepsis_organ.pkl
+[A 78/160] ITGB2 sepsis_organ: ok 22.0s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 15.56it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/ITGB2_sepsis_pathogenesis.pkl
+[A 79/160] ITGB2 sepsis_pathogenesis: ok 19.1s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 20.45it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/ITGB2_sepsis_therapeutic.pkl
+[A 80/160] ITGB2 sepsis_therapeutic: ok 18.4s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.63it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.62it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/OAS1_sepsis_biomarker_blood.pkl
+[A 81/160] OAS1 sepsis_biomarker_blood: ok 18.4s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.23it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.22it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/OAS1_sepsis_biomarker_clinic.pkl
+[A 82/160] OAS1 sepsis_biomarker_clinic: ok 20.1s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.47it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.46it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/OAS1_sepsis_circulating_leukocytes_immune.pkl
+[A 83/160] OAS1 sepsis_circulating leukocytes immune: ok 18.7s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.25it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.24it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/OAS1_sepsis_drug.pkl
+[A 84/160] OAS1 sepsis_drug: ok 16.2s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.93it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.93it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/OAS1_sepsis_immune.pkl
+[A 85/160] OAS1 sepsis_immune: ok 18.2s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.01it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.01it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/OAS1_sepsis_organ.pkl
+[A 86/160] OAS1 sepsis_organ: ok 19.3s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.31it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.30it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/OAS1_sepsis_pathogenesis.pkl
+[A 87/160] OAS1 sepsis_pathogenesis: ok 17.7s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.43it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.42it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/OAS1_sepsis_therapeutic.pkl
+[A 88/160] OAS1 sepsis_therapeutic: ok 17.2s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 10.52it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/PIK3CG_sepsis_biomarker_blood.pkl
+[A 89/160] PIK3CG sepsis_biomarker_blood: ok 17.5s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.91it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.90it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/PIK3CG_sepsis_biomarker_clinic.pkl
+[A 90/160] PIK3CG sepsis_biomarker_clinic: ok 15.9s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.94it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.93it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/PIK3CG_sepsis_circulating_leukocytes_immune.pkl
+[A 91/160] PIK3CG sepsis_circulating leukocytes immune: ok 18.9s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.42it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.41it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/PIK3CG_sepsis_drug.pkl
+[A 92/160] PIK3CG sepsis_drug: ok 42.5s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.38it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.37it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/PIK3CG_sepsis_immune.pkl
+[A 93/160] PIK3CG sepsis_immune: ok 18.3s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.80it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.79it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/PIK3CG_sepsis_organ.pkl
+[A 94/160] PIK3CG sepsis_organ: ok 16.8s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.53it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.52it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/PIK3CG_sepsis_pathogenesis.pkl
+[A 95/160] PIK3CG sepsis_pathogenesis: ok 25.0s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.28it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.27it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/PIK3CG_sepsis_therapeutic.pkl
+[A 96/160] PIK3CG sepsis_therapeutic: ok 18.5s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 21.92it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/PON1_sepsis_biomarker_blood.pkl
+[A 97/160] PON1 sepsis_biomarker_blood: ok 16.7s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 11.11it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/PON1_sepsis_biomarker_clinic.pkl
+[A 98/160] PON1 sepsis_biomarker_clinic: ok 15.8s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.78it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.76it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/PON1_sepsis_circulating_leukocytes_immune.pkl
+[A 99/160] PON1 sepsis_circulating leukocytes immune: ok 15.3s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 11.81it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/PON1_sepsis_drug.pkl
+[A 100/160] PON1 sepsis_drug: ok 12.9s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 10.49it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/PON1_sepsis_immune.pkl
+[A 101/160] PON1 sepsis_immune: ok 19.2s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.81it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.80it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/PON1_sepsis_organ.pkl
+[A 102/160] PON1 sepsis_organ: ok 16.6s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.71it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.70it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/PON1_sepsis_pathogenesis.pkl
+[A 103/160] PON1 sepsis_pathogenesis: ok 27.9s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 13.62it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/PON1_sepsis_therapeutic.pkl
+[A 104/160] PON1 sepsis_therapeutic: ok 17.7s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.10it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.09it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/S100A9_sepsis_biomarker_blood.pkl
+[A 105/160] S100A9 sepsis_biomarker_blood: ok 23.2s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.67it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.67it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/S100A9_sepsis_biomarker_clinic.pkl
+[A 106/160] S100A9 sepsis_biomarker_clinic: ok 20.5s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.02it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.01it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/S100A9_sepsis_circulating_leukocytes_immune.pkl
+[A 107/160] S100A9 sepsis_circulating leukocytes immune: ok 20.8s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.95it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.94it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/S100A9_sepsis_drug.pkl
+[A 108/160] S100A9 sepsis_drug: ok 17.0s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.59it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.58it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/S100A9_sepsis_immune.pkl
+[A 109/160] S100A9 sepsis_immune: ok 22.5s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.52it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.51it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/S100A9_sepsis_organ.pkl
+[A 110/160] S100A9 sepsis_organ: ok 42.2s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.25it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.23it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/S100A9_sepsis_pathogenesis.pkl
+[A 111/160] S100A9 sepsis_pathogenesis: ok 19.7s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.27it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.26it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/S100A9_sepsis_therapeutic.pkl
+[A 112/160] S100A9 sepsis_therapeutic: ok 18.7s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 31.75it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/SERPING1_sepsis_biomarker_blood.pkl
+[A 113/160] SERPING1 sepsis_biomarker_blood: ok 19.5s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 14.55it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/SERPING1_sepsis_biomarker_clinic.pkl
+[A 114/160] SERPING1 sepsis_biomarker_clinic: ok 20.1s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 23.10it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/SERPING1_sepsis_circulating_leukocytes_immune.pkl
+[A 115/160] SERPING1 sepsis_circulating leukocytes immune: ok 18.0s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 14.26it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/SERPING1_sepsis_drug.pkl
+[A 116/160] SERPING1 sepsis_drug: ok 17.1s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 23.91it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/SERPING1_sepsis_immune.pkl
+[A 117/160] SERPING1 sepsis_immune: ok 15.7s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 15.51it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/SERPING1_sepsis_organ.pkl
+[A 118/160] SERPING1 sepsis_organ: ok 17.5s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 19.93it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/SERPING1_sepsis_pathogenesis.pkl
+[A 119/160] SERPING1 sepsis_pathogenesis: ok 19.7s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 22.96it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/SERPING1_sepsis_therapeutic.pkl
+[A 120/160] SERPING1 sepsis_therapeutic: ok 19.3s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 14.10it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/SIRT3_sepsis_biomarker_blood.pkl
+[A 121/160] SIRT3 sepsis_biomarker_blood: ok 21.0s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.86it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.85it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/SIRT3_sepsis_biomarker_clinic.pkl
+[A 122/160] SIRT3 sepsis_biomarker_clinic: ok 18.4s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.97it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.96it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/SIRT3_sepsis_circulating_leukocytes_immune.pkl
+[A 123/160] SIRT3 sepsis_circulating leukocytes immune: ok 20.6s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.28it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.27it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/SIRT3_sepsis_drug.pkl
+[A 124/160] SIRT3 sepsis_drug: ok 18.8s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.24it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.23it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/SIRT3_sepsis_immune.pkl
+[A 125/160] SIRT3 sepsis_immune: ok 16.7s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.70it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.69it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/SIRT3_sepsis_organ.pkl
+[A 126/160] SIRT3 sepsis_organ: ok 16.9s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.21it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.20it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/SIRT3_sepsis_pathogenesis.pkl
+[A 127/160] SIRT3 sepsis_pathogenesis: ok 20.3s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.16it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.16it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/SIRT3_sepsis_therapeutic.pkl
+[A 128/160] SIRT3 sepsis_therapeutic: ok 15.3s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 34.90it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TLR6_sepsis_biomarker_blood.pkl
+[A 129/160] TLR6 sepsis_biomarker_blood: ok 16.7s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 11.98it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TLR6_sepsis_biomarker_clinic.pkl
+[A 130/160] TLR6 sepsis_biomarker_clinic: ok 15.1s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 14.18it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TLR6_sepsis_circulating_leukocytes_immune.pkl
+[A 131/160] TLR6 sepsis_circulating leukocytes immune: ok 17.9s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.66it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.65it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TLR6_sepsis_drug.pkl
+[A 132/160] TLR6 sepsis_drug: ok 16.3s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 12.76it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TLR6_sepsis_immune.pkl
+[A 133/160] TLR6 sepsis_immune: ok 19.1s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 13.70it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TLR6_sepsis_organ.pkl
+[A 134/160] TLR6 sepsis_organ: ok 18.0s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 12.82it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TLR6_sepsis_pathogenesis.pkl
+[A 135/160] TLR6 sepsis_pathogenesis: ok 14.3s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 12.99it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TLR6_sepsis_therapeutic.pkl
+[A 136/160] TLR6 sepsis_therapeutic: ok 16.8s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 13.57it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TNFRSF12A_sepsis_biomarker_blood.pkl
+[A 137/160] TNFRSF12A sepsis_biomarker_blood: ok 14.6s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 12.23it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TNFRSF12A_sepsis_biomarker_clinic.pkl
+[A 138/160] TNFRSF12A sepsis_biomarker_clinic: ok 17.0s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 11.60it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TNFRSF12A_sepsis_circulating_leukocytes_immune.pkl
+[A 139/160] TNFRSF12A sepsis_circulating leukocytes immune: ok 20.5s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 13.43it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TNFRSF12A_sepsis_drug.pkl
+[A 140/160] TNFRSF12A sepsis_drug: ok 17.0s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 10.79it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TNFRSF12A_sepsis_immune.pkl
+[A 141/160] TNFRSF12A sepsis_immune: ok 17.1s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.85it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.84it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TNFRSF12A_sepsis_organ.pkl
+[A 142/160] TNFRSF12A sepsis_organ: ok 18.0s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 12.26it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TNFRSF12A_sepsis_pathogenesis.pkl
+[A 143/160] TNFRSF12A sepsis_pathogenesis: ok 16.4s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.42it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.41it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TNFRSF12A_sepsis_therapeutic.pkl
+[A 144/160] TNFRSF12A sepsis_therapeutic: ok 16.9s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.78it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.77it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TRPM2_sepsis_biomarker_blood.pkl
+[A 145/160] TRPM2 sepsis_biomarker_blood: ok 23.7s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.55it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.55it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TRPM2_sepsis_biomarker_clinic.pkl
+[A 146/160] TRPM2 sepsis_biomarker_clinic: ok 18.5s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.41it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.40it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TRPM2_sepsis_circulating_leukocytes_immune.pkl
+[A 147/160] TRPM2 sepsis_circulating leukocytes immune: ok 16.2s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.06it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.06it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TRPM2_sepsis_drug.pkl
+[A 148/160] TRPM2 sepsis_drug: ok 20.9s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.10it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.09it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TRPM2_sepsis_immune.pkl
+[A 149/160] TRPM2 sepsis_immune: ok 59.9s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.32it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.31it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TRPM2_sepsis_organ.pkl
+[A 150/160] TRPM2 sepsis_organ: ok 57.0s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.70it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.70it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TRPM2_sepsis_pathogenesis.pkl
+[A 151/160] TRPM2 sepsis_pathogenesis: ok 50.7s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.32it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.31it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/TRPM2_sepsis_therapeutic.pkl
+[A 152/160] TRPM2 sepsis_therapeutic: ok 25.7s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.87it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.86it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/VIM_sepsis_biomarker_blood.pkl
+[A 153/160] VIM sepsis_biomarker_blood: ok 17.1s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.49it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.48it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/VIM_sepsis_biomarker_clinic.pkl
+[A 154/160] VIM sepsis_biomarker_clinic: ok 15.0s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.84it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.82it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/VIM_sepsis_circulating_leukocytes_immune.pkl
+[A 155/160] VIM sepsis_circulating leukocytes immune: ok 20.3s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.63it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.62it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/VIM_sepsis_drug.pkl
+[A 156/160] VIM sepsis_drug: ok 25.8s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 12.34it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/VIM_sepsis_immune.pkl
+[A 157/160] VIM sepsis_immune: ok 33.8s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 12.75it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/VIM_sepsis_organ.pkl
+[A 158/160] VIM sepsis_organ: ok 35.1s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 14.56it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/VIM_sepsis_pathogenesis.pkl
+[A 159/160] VIM sepsis_pathogenesis: ok 36.5s
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 10.09it/s]
+INFO:hybrid_llm_eval:Saved /home/i257611/Rayyan_Thesis/baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_20gene/hybrid_pkl/VIM_sepsis_therapeutic.pkl
+[A 160/160] VIM sepsis_therapeutic: ok 24.8s
+25 MiB
+=== pass B 2026-12-23T11:30:54Z ===
+/home/i257611/Rayyan_Thesis/baseline_khan_sepsis/venv/lib/python3.13/site-packages/pydantic/_internal/_generate_schema.py:2422: UnsupportedFieldAttributeWarning: The 'validate_default' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'validate_default' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+pass B: 160 result files
+[B 1/160] ADAM10 sepsis_biomarker_blood: Pass 45.2s
+[B 2/160] ADAM10 sepsis_biomarker_clinic: Fail 2.5s
+[B 3/160] ADAM10 sepsis_circulating_leukocytes_immune: Fail 2.4s
+[B 4/160] ADAM10 sepsis_drug: Fail 1.9s
+[B 5/160] ADAM10 sepsis_immune: Pass 2.0s
+[B 6/160] ADAM10 sepsis_organ: Pass 4.1s
+[B 7/160] ADAM10 sepsis_pathogenesis: Pass 2.5s
+[B 8/160] ADAM10 sepsis_therapeutic: Pass 2.0s
+[B 9/160] CD24 sepsis_biomarker_blood: Fail 1.9s
+[B 10/160] CD24 sepsis_biomarker_clinic: Fail 3.8s
+[B 11/160] CD24 sepsis_circulating_leukocytes_immune: Fail 2.9s
+[B 12/160] CD24 sepsis_drug: Fail 2.1s
+[B 13/160] CD24 sepsis_immune: Fail 2.4s
+[B 14/160] CD24 sepsis_organ: Fail 2.0s
+[B 15/160] CD24 sepsis_pathogenesis: Pass 19.3s
+[B 16/160] CD24 sepsis_therapeutic: Pass 8.7s
+[B 17/160] CD59 sepsis_biomarker_blood: Fail 2.3s
+[B 18/160] CD59 sepsis_biomarker_clinic: Fail 2.3s
+[B 19/160] CD59 sepsis_circulating_leukocytes_immune: Fail 2.2s
+[B 20/160] CD59 sepsis_drug: Fail 2.3s
+[B 21/160] CD59 sepsis_immune: Fail 2.5s
+[B 22/160] CD59 sepsis_organ: Fail 1.5s
+[B 23/160] CD59 sepsis_pathogenesis: Fail 1.9s
+[B 24/160] CD59 sepsis_therapeutic: Fail 2.8s
+[B 25/160] CD83 sepsis_biomarker_blood: Fail 3.1s
+[B 26/160] CD83 sepsis_biomarker_clinic: Fail 1.1s
+[B 27/160] CD83 sepsis_circulating_leukocytes_immune: Fail 1.5s
+[B 28/160] CD83 sepsis_drug: Fail 2.3s
+[B 29/160] CD83 sepsis_immune: Fail 2.8s
+[B 30/160] CD83 sepsis_organ: Fail 1.7s
+[B 31/160] CD83 sepsis_pathogenesis: Fail 2.5s
+[B 32/160] CD83 sepsis_therapeutic: Fail 1.5s
+[B 33/160] CEACAM1 sepsis_biomarker_blood: Fail 3.1s
+[B 34/160] CEACAM1 sepsis_biomarker_clinic: Fail 2.5s
+[B 35/160] CEACAM1 sepsis_circulating_leukocytes_immune: Fail 2.5s
+[B 36/160] CEACAM1 sepsis_drug: Fail 2.0s
+[B 37/160] CEACAM1 sepsis_immune: Fail 2.1s
+[B 38/160] CEACAM1 sepsis_organ: Fail 2.0s
+[B 39/160] CEACAM1 sepsis_pathogenesis: Pass 9.6s
+[B 40/160] CEACAM1 sepsis_therapeutic: Pass 6.4s
+[B 41/160] CHUK sepsis_biomarker_blood: Fail 2.5s
+[B 42/160] CHUK sepsis_biomarker_clinic: Fail 2.8s
+[B 43/160] CHUK sepsis_circulating_leukocytes_immune: Fail 2.0s
+[B 44/160] CHUK sepsis_drug: Fail 1.8s
+[B 45/160] CHUK sepsis_immune: Fail 1.7s
+[B 46/160] CHUK sepsis_organ: Fail 1.7s
+[B 47/160] CHUK sepsis_pathogenesis: Fail 2.2s
+[B 48/160] CHUK sepsis_therapeutic: Fail 1.8s
+[B 49/160] HAMP sepsis_biomarker_blood: Fail 3.5s
+[B 50/160] HAMP sepsis_biomarker_clinic: Pass 2.1s
+[B 51/160] HAMP sepsis_circulating_leukocytes_immune: Fail 3.5s
+[B 52/160] HAMP sepsis_drug: Fail 2.4s
+[B 53/160] HAMP sepsis_immune: Fail 2.8s
+[B 54/160] HAMP sepsis_organ: Fail 2.8s
+[B 55/160] HAMP sepsis_pathogenesis: Fail 1.8s
+[B 56/160] HAMP sepsis_therapeutic: Fail 2.4s
+[B 57/160] HLA-DQB1 sepsis_biomarker_blood: Fail 2.5s
+[B 58/160] HLA-DQB1 sepsis_biomarker_clinic: Fail 3.2s
+[B 59/160] HLA-DQB1 sepsis_circulating_leukocytes_immune: Fail 2.6s
+[B 60/160] HLA-DQB1 sepsis_drug: Fail 3.0s
+[B 61/160] HLA-DQB1 sepsis_immune: Pass 7.1s
+[B 62/160] HLA-DQB1 sepsis_organ: Fail 3.2s
+[B 63/160] HLA-DQB1 sepsis_pathogenesis: Fail 2.6s
+[B 64/160] HLA-DQB1 sepsis_therapeutic: Fail 3.3s
+[B 65/160] IL1R2 sepsis_biomarker_blood: Pass 1.9s
+[B 66/160] IL1R2 sepsis_biomarker_clinic: Pass 2.3s
+[B 67/160] IL1R2 sepsis_circulating_leukocytes_immune: Pass 3.3s
+[B 68/160] IL1R2 sepsis_drug: Fail 2.8s
+[B 69/160] IL1R2 sepsis_immune: Pass 2.4s
+[B 70/160] IL1R2 sepsis_organ: Fail 2.4s
+[B 71/160] IL1R2 sepsis_pathogenesis: Pass 6.7s
+[B 72/160] IL1R2 sepsis_therapeutic: Pass 3.7s
+[B 73/160] ITGB2 sepsis_biomarker_blood: Fail 2.0s
+[B 74/160] ITGB2 sepsis_biomarker_clinic: Fail 1.8s
+[B 75/160] ITGB2 sepsis_circulating_leukocytes_immune: Pass 3.1s
+[B 76/160] ITGB2 sepsis_drug: Fail 2.3s
+[B 77/160] ITGB2 sepsis_immune: Pass 3.7s
+[B 78/160] ITGB2 sepsis_organ: Pass 2.8s
+[B 79/160] ITGB2 sepsis_pathogenesis: Pass 2.6s
+[B 80/160] ITGB2 sepsis_therapeutic: Fail 2.8s
+[B 81/160] OAS1 sepsis_biomarker_blood: Fail 3.5s
+[B 82/160] OAS1 sepsis_biomarker_clinic: Fail 3.4s
+[B 83/160] OAS1 sepsis_circulating_leukocytes_immune: Fail 1.6s
+[B 84/160] OAS1 sepsis_drug: Fail 4.1s
+[B 85/160] OAS1 sepsis_immune: Fail 2.5s
+[B 86/160] OAS1 sepsis_organ: Fail 3.7s
+[B 87/160] OAS1 sepsis_pathogenesis: Pass 5.1s
+[B 88/160] OAS1 sepsis_therapeutic: Pass 7.4s
+[B 89/160] PIK3CG sepsis_biomarker_blood: Fail 2.6s
+[B 90/160] PIK3CG sepsis_biomarker_clinic: Fail 2.5s
+[B 91/160] PIK3CG sepsis_circulating_leukocytes_immune: Fail 2.5s
+[B 92/160] PIK3CG sepsis_drug: Pass 4.0s
+[B 93/160] PIK3CG sepsis_immune: Fail 2.5s
+[B 94/160] PIK3CG sepsis_organ: Pass 2.2s
+[B 95/160] PIK3CG sepsis_pathogenesis: Pass 4.0s
+[B 96/160] PIK3CG sepsis_therapeutic: Pass 3.1s
+[B 97/160] PON1 sepsis_biomarker_blood: Fail 2.1s
+[B 98/160] PON1 sepsis_biomarker_clinic: Fail 2.3s
+[B 99/160] PON1 sepsis_circulating_leukocytes_immune: Fail 3.0s
+[B 100/160] PON1 sepsis_drug: Fail 1.5s
+[B 101/160] PON1 sepsis_immune: Fail 2.4s
+[B 102/160] PON1 sepsis_organ: Fail 3.3s
+[B 103/160] PON1 sepsis_pathogenesis: Fail 4.0s
+[B 104/160] PON1 sepsis_therapeutic: Fail 2.6s
+[B 105/160] S100A9 sepsis_biomarker_blood: Pass 3.3s
+[B 106/160] S100A9 sepsis_biomarker_clinic: Fail 2.2s
+[B 107/160] S100A9 sepsis_circulating_leukocytes_immune: Fail 3.6s
+[B 108/160] S100A9 sepsis_drug: Pass 1.4s
+[B 109/160] S100A9 sepsis_immune: Pass 3.8s
+[B 110/160] S100A9 sepsis_organ: Pass 2.0s
+[B 111/160] S100A9 sepsis_pathogenesis: Pass 2.4s
+[B 112/160] S100A9 sepsis_therapeutic: Pass 2.3s
+[B 113/160] SERPING1 sepsis_biomarker_blood: Fail 2.4s
+[B 114/160] SERPING1 sepsis_biomarker_clinic: Fail 1.7s
+[B 115/160] SERPING1 sepsis_circulating_leukocytes_immune: Fail 1.6s
+[B 116/160] SERPING1 sepsis_drug: Fail 2.2s
+[B 117/160] SERPING1 sepsis_immune: Fail 2.1s
+[B 118/160] SERPING1 sepsis_organ: Fail 2.5s
+[B 119/160] SERPING1 sepsis_pathogenesis: Fail 1.7s
+[B 120/160] SERPING1 sepsis_therapeutic: Fail 2.8s
+[B 121/160] SIRT3 sepsis_biomarker_blood: Pass 5.0s
+[B 122/160] SIRT3 sepsis_biomarker_clinic: Pass 2.3s
+[B 123/160] SIRT3 sepsis_circulating_leukocytes_immune: Fail 3.6s
+[B 124/160] SIRT3 sepsis_drug: Fail 2.6s
+[B 125/160] SIRT3 sepsis_immune: Fail 3.3s
+[B 126/160] SIRT3 sepsis_organ: Pass 2.1s
+[B 127/160] SIRT3 sepsis_pathogenesis: Pass 2.3s
+[B 128/160] SIRT3 sepsis_therapeutic: Fail 2.2s
+[B 129/160] TLR6 sepsis_biomarker_blood: Fail 3.3s
+[B 130/160] TLR6 sepsis_biomarker_clinic: Fail 2.7s
+[B 131/160] TLR6 sepsis_circulating_leukocytes_immune: Fail 1.6s
+[B 132/160] TLR6 sepsis_drug: Pass 7.1s
+[B 133/160] TLR6 sepsis_immune: Fail 3.0s
+[B 134/160] TLR6 sepsis_organ: Fail 2.1s
+[B 135/160] TLR6 sepsis_pathogenesis: Fail 1.9s
+[B 136/160] TLR6 sepsis_therapeutic: Fail 1.3s
+[B 137/160] TNFRSF12A sepsis_biomarker_blood: Fail 2.1s
+[B 138/160] TNFRSF12A sepsis_biomarker_clinic: Pass 1.7s
+[B 139/160] TNFRSF12A sepsis_circulating_leukocytes_immune: Fail 2.0s
+[B 140/160] TNFRSF12A sepsis_drug: Fail 2.4s
+[B 141/160] TNFRSF12A sepsis_immune: Fail 2.2s
+[B 142/160] TNFRSF12A sepsis_organ: Fail 2.2s
+[B 143/160] TNFRSF12A sepsis_pathogenesis: Pass 1.4s
+[B 144/160] TNFRSF12A sepsis_therapeutic: Pass 5.7s
+[B 145/160] TRPM2 sepsis_biomarker_blood: Fail 2.3s
+[B 146/160] TRPM2 sepsis_biomarker_clinic: Pass 5.7s
+[B 147/160] TRPM2 sepsis_circulating_leukocytes_immune: Pass 21.1s
+[B 148/160] TRPM2 sepsis_drug: Fail 2.8s
+[B 149/160] TRPM2 sepsis_immune: Pass 2.4s
+[B 150/160] TRPM2 sepsis_organ: Pass 21.6s
+[B 151/160] TRPM2 sepsis_pathogenesis: Pass 2.3s
+[B 152/160] TRPM2 sepsis_therapeutic: Pass 3.9s
+[B 153/160] VIM sepsis_biomarker_blood: Fail 3.1s
+[B 154/160] VIM sepsis_biomarker_clinic: Fail 2.2s
+[B 155/160] VIM sepsis_circulating_leukocytes_immune: Pass 2.5s
+[B 156/160] VIM sepsis_drug: Fail 5.7s
+[B 157/160] VIM sepsis_immune: Pass 2.0s
+[B 158/160] VIM sepsis_organ: Pass 2.4s
+[B 159/160] VIM sepsis_pathogenesis: Pass 2.6s
+[B 160/160] VIM sepsis_therapeutic: Pass 1.8s
+[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25h/home/i257611/Rayyan_Thesis/baseline_khan_sepsis/venv/lib/python3.13/site-packages/pydantic/_internal/_generate_schema.py:2422: UnsupportedFieldAttributeWarning: The 'validate_default' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'validate_default' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+160 rows exported
+=== chain finished 2026-12-23T11:40:05Z ===

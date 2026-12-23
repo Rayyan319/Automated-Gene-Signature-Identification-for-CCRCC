@@ -1,0 +1,21 @@
+.env
+*.env
+models/
+*/data/
+venv/
+__pycache__/
+
+# third-party repositories cloned for reference (no licence files); their commits are recorded in README.md
+baseline_khan_sepsis/upstream/
+ccrcc_signature/reference/
+# derived from the authors' unlicensed data; regenerate with code/export_authors_rows.py
+baseline_khan_sepsis/runs/authors_reference/
+# run still in progress; commit when finished
+baseline_khan_sepsis/runs/2026-12_qwen3.8-27b_local_609/
+# not part of the reproduction yet
+ccrcc_signature/
+docs/
+*.pdf
+!baseline_khan_sepsis/runs/**/*.pdf
+# supervisor documents, not reproduced work
+Rayyan_Student_Action_Plan_*.md

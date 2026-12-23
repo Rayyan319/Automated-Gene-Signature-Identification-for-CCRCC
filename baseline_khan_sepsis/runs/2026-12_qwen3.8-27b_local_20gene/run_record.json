@@ -1,0 +1,95 @@
+{
+  "pipeline": "baseline_khan_sepsis",
+  "stage": "naive",
+  "run": "2026-12_qwen3.8-27b_local_20gene",
+  "finished_utc": "2026-12-23T10:20:06+00:00",
+  "upstream_commit": "4d14ac7f89d684b3523b9c4b0496b13614f458e2",
+  "model_file": "Qwen3.8-27B-Q4_K_S.gguf",
+  "model_sha256": "668942fa3f7cbe6692fed21663d6f3d272212b0c6a07e4bbdc8cecf22f4ca447",
+  "server": "llama.cpp llama-server b12860-6-g81a22ceb7; -c 4096 -np 1 -t 12 --jinja --reasoning-budget 0 (thinking off); -ngl 36 for rows 1-89 (GPU shared, ~10.8 GB free); a power outage stopped the run on 2026-12-23; resumed with -ngl 50 for rows 90-122 (~15 GB free); after the other GPU services stopped, restarted with all layers on the GPU (-ngl 99) for rows 123+. GPU offload changes speed, not model output.",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 1024,
+    "attempts_per_row": 3,
+    "response_format": "json_object"
+  },
+  "gene_selection": "seeded random sample: random.Random(2026).sample(sorted 609 PS1 genes, 20)",
+  "genes": [
+    "ADAM10",
+    "CD24",
+    "CD59",
+    "CD83",
+    "CEACAM1",
+    "CHUK",
+    "HAMP",
+    "HLA-DQB1",
+    "IL1R2",
+    "ITGB2",
+    "OAS1",
+    "PIK3CG",
+    "PON1",
+    "S100A9",
+    "SERPING1",
+    "SIRT3",
+    "TLR6",
+    "TNFRSF12A",
+    "TRPM2",
+    "VIM"
+  ],
+  "totals": {
+    "rows_expected": 160,
+    "rows_attempted": 160,
+    "rows_ok": 160,
+    "rows_failed": 0,
+    "api_attempts": 160,
+    "retries": 0,
+    "prompt_tokens": 83148,
+    "completion_tokens": 38455,
+    "seconds_total": 4796.9
+  },
+  "billed_cost_usd": 0.0,
+  "notes": [
+    "Local run; no API cost. Electricity not measured.",
+    "GPU shared with other users' processes during the run (about 10.8 GB of 20 GB free), so speed is not the full-GPU speed."
+  ],
+  "hybrid": {
+    "pipeline": "authors' hybrid_llm_eval.py (upstream 4d14ac7), run in two passes; fusion does not read the judge verdict, so results match the authors' row-by-row order",
+    "pass_a": {
+      "model": "Qwen3.8-27B-Q4_K_S via llama-server -ngl 99 -c 8192 (thinking off)",
+      "retrieval": "SPECTER2 + Chroma fullSepsis_vApr29 (MD5 e5d4d3bcd43f22ec0563aa7d0eec2045), top_k 25, cross-encoder rerank to 5",
+      "rows_ok": 160,
+      "rows_failed": 0,
+      "start_utc": "2026-12-23T10:37:01Z",
+      "end_utc": "2026-12-23T11:30:54Z",
+      "seconds_per_row": 20.2,
+      "llm_calls": 320,
+      "prompt_tokens": 289795,
+      "completion_tokens": 56878
+    },
+    "pass_b": {
+      "judge": "phi4 via Ollama, LlamaIndex FaithfulnessEvaluator",
+      "rows_judged": 160,
+      "pass": 52,
+      "fail": 108,
+      "start_utc": "2026-12-23T11:30:54Z",
+      "end_utc": "2026-12-23T11:40:05Z",
+      "seconds_per_row": 3.4,
+      "tokens": "not logged (Ollama)"
+    },
+    "patches": [
+      "reranker built once and cached (upstream builds one per query; crashed the GPT OSS run with 'Cannot copy out of meta tensor')",
+      "OpenAI-compatible provider added to HybridConfig.get_llm, with a token ledger (hybrid_ledger.jsonl)",
+      "pass A sets faithfulness to 'Not Evaluated'; pass B fills it in"
+    ],
+    "incidents": [
+      "first launch upgraded llama-index-core to 0.14.26 when llama-index-llms-azure-openai was installed without constraints; stopped after 3 rows, those 3 pickles and the ledger deleted, environment restored with uv pip sync to the frozen versions (core 0.12.43), azure library reinstalled under constraints_hybrid.txt (0.3.4), run restarted from row 1"
+    ],
+    "outputs": [
+      "hybrid_pkl/ (one pickle per row, includes retrieved passages)",
+      "hybrid_rows_qwen3.8-27b_local.csv",
+      "hybrid_ledger.jsonl",
+      "hybrid_chain.log"
+    ],
+    "comparison_note": "Authors' HybridLLM_score (2_GenomeWideFiltering_.ipynb cell 66) uses only rows with RAG_Evaluation_Result=='Pass'; genes with no passing row have no score. With that rule: 13 genes scored by both, gene-score MAE 0.253, bias +0.196, Spearman 0.06. Qwen has no passing row for 5 genes, the authors for 3, both for 1 (CD59). An earlier figure (MAE 0.242) averaged all rows and does not follow the authors' rule."
+  }
+}

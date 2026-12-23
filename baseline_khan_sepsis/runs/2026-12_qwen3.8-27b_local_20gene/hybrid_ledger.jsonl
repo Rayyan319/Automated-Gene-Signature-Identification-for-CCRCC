@@ -1,0 +1,640 @@
+{"pass": "A", "call": "task", "seconds": 6.98, "prompt_tokens": 1097, "completion_tokens": 110, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:37:43+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.64, "prompt_tokens": 674, "completion_tokens": 236, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:37:56+00:00"}
+{"pass": "A", "call": "row", "gene_name": "ADAM10", "json_key": "sepsis_biomarker_blood", "status": "ok", "seconds": 31.06, "utc": "2026-12-23T10:37:56+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.97, "prompt_tokens": 1136, "completion_tokens": 76, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:38:01+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.99, "prompt_tokens": 641, "completion_tokens": 224, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:38:13+00:00"}
+{"pass": "A", "call": "row", "gene_name": "ADAM10", "json_key": "sepsis_biomarker_clinic", "status": "ok", "seconds": 17.1, "utc": "2026-12-23T10:38:13+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.28, "prompt_tokens": 1201, "completion_tokens": 60, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:38:17+00:00"}
+{"pass": "A", "call": "task", "seconds": 14.6, "prompt_tokens": 656, "completion_tokens": 275, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:38:32+00:00"}
+{"pass": "A", "call": "row", "gene_name": "ADAM10", "json_key": "sepsis_circulating leukocytes immune", "status": "ok", "seconds": 19.03, "utc": "2026-12-23T10:38:32+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.12, "prompt_tokens": 1424, "completion_tokens": 73, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:38:37+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.58, "prompt_tokens": 641, "completion_tokens": 215, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:38:49+00:00"}
+{"pass": "A", "call": "row", "gene_name": "ADAM10", "json_key": "sepsis_drug", "status": "ok", "seconds": 16.91, "utc": "2026-12-23T10:38:49+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.34, "prompt_tokens": 1133, "completion_tokens": 82, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:38:54+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.61, "prompt_tokens": 632, "completion_tokens": 214, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:39:06+00:00"}
+{"pass": "A", "call": "row", "gene_name": "ADAM10", "json_key": "sepsis_immune", "status": "ok", "seconds": 17.1, "utc": "2026-12-23T10:39:06+00:00"}
+{"pass": "A", "call": "task", "seconds": 8.15, "prompt_tokens": 1162, "completion_tokens": 138, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:39:14+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.51, "prompt_tokens": 727, "completion_tokens": 212, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:39:26+00:00"}
+{"pass": "A", "call": "row", "gene_name": "ADAM10", "json_key": "sepsis_organ", "status": "ok", "seconds": 19.83, "utc": "2026-12-23T10:39:26+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.16, "prompt_tokens": 1076, "completion_tokens": 100, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:39:32+00:00"}
+{"pass": "A", "call": "task", "seconds": 14.45, "prompt_tokens": 678, "completion_tokens": 272, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:39:46+00:00"}
+{"pass": "A", "call": "row", "gene_name": "ADAM10", "json_key": "sepsis_pathogenesis", "status": "ok", "seconds": 20.77, "utc": "2026-12-23T10:39:46+00:00"}
+{"pass": "A", "call": "task", "seconds": 28.36, "prompt_tokens": 1061, "completion_tokens": 540, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:40:15+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.31, "prompt_tokens": 691, "completion_tokens": 208, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:40:26+00:00"}
+{"pass": "A", "call": "row", "gene_name": "ADAM10", "json_key": "sepsis_therapeutic", "status": "ok", "seconds": 39.81, "utc": "2026-12-23T10:40:26+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.78, "prompt_tokens": 1069, "completion_tokens": 73, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:40:31+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.65, "prompt_tokens": 654, "completion_tokens": 196, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:40:42+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD24", "json_key": "sepsis_biomarker_blood", "status": "ok", "seconds": 15.56, "utc": "2026-12-23T10:40:42+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.01, "prompt_tokens": 1203, "completion_tokens": 74, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:40:47+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.37, "prompt_tokens": 655, "completion_tokens": 210, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:40:58+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD24", "json_key": "sepsis_biomarker_clinic", "status": "ok", "seconds": 16.54, "utc": "2026-12-23T10:40:58+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.49, "prompt_tokens": 1056, "completion_tokens": 87, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:41:04+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.65, "prompt_tokens": 657, "completion_tokens": 236, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:41:17+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD24", "json_key": "sepsis_circulating leukocytes immune", "status": "ok", "seconds": 18.3, "utc": "2026-12-23T10:41:17+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.96, "prompt_tokens": 959, "completion_tokens": 77, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:41:22+00:00"}
+{"pass": "A", "call": "task", "seconds": 8.54, "prompt_tokens": 593, "completion_tokens": 155, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:41:30+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD24", "json_key": "sepsis_drug", "status": "ok", "seconds": 13.61, "utc": "2026-12-23T10:41:30+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.33, "prompt_tokens": 1040, "completion_tokens": 84, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:41:36+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.09, "prompt_tokens": 646, "completion_tokens": 225, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:41:48+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD24", "json_key": "sepsis_immune", "status": "ok", "seconds": 17.53, "utc": "2026-12-23T10:41:48+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.79, "prompt_tokens": 1116, "completion_tokens": 72, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:41:53+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.58, "prompt_tokens": 636, "completion_tokens": 235, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:42:05+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD24", "json_key": "sepsis_organ", "status": "ok", "seconds": 17.51, "utc": "2026-12-23T10:42:05+00:00"}
+{"pass": "A", "call": "task", "seconds": 3.44, "prompt_tokens": 904, "completion_tokens": 49, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:42:09+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.44, "prompt_tokens": 637, "completion_tokens": 252, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:42:22+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD24", "json_key": "sepsis_pathogenesis", "status": "ok", "seconds": 16.97, "utc": "2026-12-23T10:42:22+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.27, "prompt_tokens": 875, "completion_tokens": 85, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:42:28+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.39, "prompt_tokens": 615, "completion_tokens": 192, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:42:38+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD24", "json_key": "sepsis_therapeutic", "status": "ok", "seconds": 15.85, "utc": "2026-12-23T10:42:38+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.74, "prompt_tokens": 911, "completion_tokens": 74, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:42:43+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.69, "prompt_tokens": 676, "completion_tokens": 237, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:42:56+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD59", "json_key": "sepsis_biomarker_blood", "status": "ok", "seconds": 17.58, "utc": "2026-12-23T10:42:56+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.81, "prompt_tokens": 1082, "completion_tokens": 72, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:43:01+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.03, "prompt_tokens": 622, "completion_tokens": 205, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:43:12+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD59", "json_key": "sepsis_biomarker_clinic", "status": "ok", "seconds": 16.0, "utc": "2026-12-23T10:43:12+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.02, "prompt_tokens": 1004, "completion_tokens": 79, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:43:17+00:00"}
+{"pass": "A", "call": "task", "seconds": 14.28, "prompt_tokens": 657, "completion_tokens": 269, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:43:31+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD59", "json_key": "sepsis_circulating leukocytes immune", "status": "ok", "seconds": 19.45, "utc": "2026-12-23T10:43:31+00:00"}
+{"pass": "A", "call": "task", "seconds": 3.77, "prompt_tokens": 762, "completion_tokens": 58, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:43:35+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.92, "prompt_tokens": 653, "completion_tokens": 202, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:43:46+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD59", "json_key": "sepsis_drug", "status": "ok", "seconds": 14.79, "utc": "2026-12-23T10:43:46+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.59, "prompt_tokens": 998, "completion_tokens": 94, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:43:52+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.06, "prompt_tokens": 703, "completion_tokens": 244, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:44:05+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD59", "json_key": "sepsis_immune", "status": "ok", "seconds": 18.8, "utc": "2026-12-23T10:44:05+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.32, "prompt_tokens": 1064, "completion_tokens": 104, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:44:11+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.27, "prompt_tokens": 729, "completion_tokens": 208, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:44:22+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD59", "json_key": "sepsis_organ", "status": "ok", "seconds": 17.75, "utc": "2026-12-23T10:44:22+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.9, "prompt_tokens": 953, "completion_tokens": 96, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:44:29+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.72, "prompt_tokens": 656, "completion_tokens": 258, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:44:42+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD59", "json_key": "sepsis_pathogenesis", "status": "ok", "seconds": 19.76, "utc": "2026-12-23T10:44:42+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.82, "prompt_tokens": 894, "completion_tokens": 97, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:44:48+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.17, "prompt_tokens": 672, "completion_tokens": 187, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:44:58+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD59", "json_key": "sepsis_therapeutic", "status": "ok", "seconds": 16.15, "utc": "2026-12-23T10:44:58+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.63, "prompt_tokens": 1107, "completion_tokens": 88, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:45:04+00:00"}
+{"pass": "A", "call": "task", "seconds": 9.84, "prompt_tokens": 643, "completion_tokens": 181, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:45:14+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD83", "json_key": "sepsis_biomarker_blood", "status": "ok", "seconds": 15.64, "utc": "2026-12-23T10:45:14+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.16, "prompt_tokens": 1098, "completion_tokens": 84, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:45:19+00:00"}
+{"pass": "A", "call": "task", "seconds": 9.96, "prompt_tokens": 659, "completion_tokens": 183, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:45:29+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD83", "json_key": "sepsis_biomarker_clinic", "status": "ok", "seconds": 15.29, "utc": "2026-12-23T10:45:29+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.51, "prompt_tokens": 987, "completion_tokens": 109, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:45:36+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.72, "prompt_tokens": 647, "completion_tokens": 258, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:45:50+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD83", "json_key": "sepsis_circulating leukocytes immune", "status": "ok", "seconds": 20.39, "utc": "2026-12-23T10:45:50+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.68, "prompt_tokens": 1088, "completion_tokens": 90, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:45:55+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.55, "prompt_tokens": 599, "completion_tokens": 215, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:46:07+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD83", "json_key": "sepsis_drug", "status": "ok", "seconds": 17.33, "utc": "2026-12-23T10:46:07+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.4, "prompt_tokens": 985, "completion_tokens": 110, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:46:14+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.51, "prompt_tokens": 665, "completion_tokens": 194, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:46:24+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD83", "json_key": "sepsis_immune", "status": "ok", "seconds": 17.03, "utc": "2026-12-23T10:46:24+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.99, "prompt_tokens": 1127, "completion_tokens": 115, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:46:31+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.73, "prompt_tokens": 676, "completion_tokens": 218, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:46:43+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD83", "json_key": "sepsis_organ", "status": "ok", "seconds": 18.86, "utc": "2026-12-23T10:46:43+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.84, "prompt_tokens": 913, "completion_tokens": 100, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:46:49+00:00"}
+{"pass": "A", "call": "task", "seconds": 15.39, "prompt_tokens": 664, "completion_tokens": 291, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:47:04+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD83", "json_key": "sepsis_pathogenesis", "status": "ok", "seconds": 21.33, "utc": "2026-12-23T10:47:04+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.4, "prompt_tokens": 884, "completion_tokens": 69, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:47:09+00:00"}
+{"pass": "A", "call": "task", "seconds": 9.66, "prompt_tokens": 642, "completion_tokens": 177, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:47:19+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CD83", "json_key": "sepsis_therapeutic", "status": "ok", "seconds": 14.22, "utc": "2026-12-23T10:47:19+00:00"}
+{"pass": "A", "call": "task", "seconds": 7.73, "prompt_tokens": 772, "completion_tokens": 136, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:47:26+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.08, "prompt_tokens": 708, "completion_tokens": 224, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:47:38+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CEACAM1", "json_key": "sepsis_biomarker_blood", "status": "ok", "seconds": 19.92, "utc": "2026-12-23T10:47:38+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.2, "prompt_tokens": 851, "completion_tokens": 64, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:47:43+00:00"}
+{"pass": "A", "call": "task", "seconds": 8.42, "prompt_tokens": 628, "completion_tokens": 153, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:47:51+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CEACAM1", "json_key": "sepsis_biomarker_clinic", "status": "ok", "seconds": 12.71, "utc": "2026-12-23T10:47:51+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.15, "prompt_tokens": 1021, "completion_tokens": 100, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:47:57+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.65, "prompt_tokens": 677, "completion_tokens": 256, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:48:11+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CEACAM1", "json_key": "sepsis_circulating leukocytes immune", "status": "ok", "seconds": 19.93, "utc": "2026-12-23T10:48:11+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.82, "prompt_tokens": 1064, "completion_tokens": 74, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:48:16+00:00"}
+{"pass": "A", "call": "task", "seconds": 8.85, "prompt_tokens": 639, "completion_tokens": 161, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:48:25+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CEACAM1", "json_key": "sepsis_drug", "status": "ok", "seconds": 13.76, "utc": "2026-12-23T10:48:25+00:00"}
+{"pass": "A", "call": "task", "seconds": 7.86, "prompt_tokens": 1133, "completion_tokens": 132, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:48:33+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.25, "prompt_tokens": 720, "completion_tokens": 227, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:48:45+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CEACAM1", "json_key": "sepsis_immune", "status": "ok", "seconds": 20.22, "utc": "2026-12-23T10:48:45+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.71, "prompt_tokens": 1014, "completion_tokens": 92, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:48:51+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.89, "prompt_tokens": 721, "completion_tokens": 200, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:49:02+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CEACAM1", "json_key": "sepsis_organ", "status": "ok", "seconds": 16.66, "utc": "2026-12-23T10:49:02+00:00"}
+{"pass": "A", "call": "task", "seconds": 8.88, "prompt_tokens": 2657, "completion_tokens": 125, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:49:11+00:00"}
+{"pass": "A", "call": "task", "seconds": 19.68, "prompt_tokens": 681, "completion_tokens": 376, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:49:31+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CEACAM1", "json_key": "sepsis_pathogenesis", "status": "ok", "seconds": 28.8, "utc": "2026-12-23T10:49:31+00:00"}
+{"pass": "A", "call": "task", "seconds": 8.39, "prompt_tokens": 2660, "completion_tokens": 115, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:49:39+00:00"}
+{"pass": "A", "call": "task", "seconds": 9.57, "prompt_tokens": 637, "completion_tokens": 175, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:49:49+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CEACAM1", "json_key": "sepsis_therapeutic", "status": "ok", "seconds": 18.22, "utc": "2026-12-23T10:49:49+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.53, "prompt_tokens": 832, "completion_tokens": 72, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:49:53+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.23, "prompt_tokens": 650, "completion_tokens": 248, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:50:07+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CHUK", "json_key": "sepsis_biomarker_blood", "status": "ok", "seconds": 17.86, "utc": "2026-12-23T10:50:07+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.68, "prompt_tokens": 598, "completion_tokens": 84, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:50:11+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.07, "prompt_tokens": 686, "completion_tokens": 205, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:50:22+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CHUK", "json_key": "sepsis_biomarker_clinic", "status": "ok", "seconds": 15.86, "utc": "2026-12-23T10:50:22+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.53, "prompt_tokens": 919, "completion_tokens": 70, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:50:27+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.66, "prompt_tokens": 668, "completion_tokens": 237, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:50:40+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CHUK", "json_key": "sepsis_circulating leukocytes immune", "status": "ok", "seconds": 17.29, "utc": "2026-12-23T10:50:40+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.06, "prompt_tokens": 882, "completion_tokens": 61, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:50:44+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.07, "prompt_tokens": 674, "completion_tokens": 205, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:50:55+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CHUK", "json_key": "sepsis_drug", "status": "ok", "seconds": 15.22, "utc": "2026-12-23T10:50:55+00:00"}
+{"pass": "A", "call": "task", "seconds": 3.4, "prompt_tokens": 971, "completion_tokens": 46, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:50:58+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.25, "prompt_tokens": 642, "completion_tokens": 209, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:51:10+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CHUK", "json_key": "sepsis_immune", "status": "ok", "seconds": 14.76, "utc": "2026-12-23T10:51:10+00:00"}
+{"pass": "A", "call": "task", "seconds": 3.22, "prompt_tokens": 834, "completion_tokens": 46, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:51:13+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.7, "prompt_tokens": 634, "completion_tokens": 198, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:51:24+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CHUK", "json_key": "sepsis_organ", "status": "ok", "seconds": 14.02, "utc": "2026-12-23T10:51:24+00:00"}
+{"pass": "A", "call": "task", "seconds": 3.94, "prompt_tokens": 882, "completion_tokens": 59, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:51:28+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.9, "prompt_tokens": 644, "completion_tokens": 202, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:51:39+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CHUK", "json_key": "sepsis_pathogenesis", "status": "ok", "seconds": 14.97, "utc": "2026-12-23T10:51:39+00:00"}
+{"pass": "A", "call": "task", "seconds": 3.6, "prompt_tokens": 782, "completion_tokens": 54, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:51:42+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.84, "prompt_tokens": 650, "completion_tokens": 221, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:51:54+00:00"}
+{"pass": "A", "call": "row", "gene_name": "CHUK", "json_key": "sepsis_therapeutic", "status": "ok", "seconds": 15.55, "utc": "2026-12-23T10:51:54+00:00"}
+{"pass": "A", "call": "task", "seconds": 17.43, "prompt_tokens": 1013, "completion_tokens": 324, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:52:12+00:00"}
+{"pass": "A", "call": "task", "seconds": 15.55, "prompt_tokens": 711, "completion_tokens": 293, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:52:27+00:00"}
+{"pass": "A", "call": "row", "gene_name": "HAMP", "json_key": "sepsis_biomarker_blood", "status": "ok", "seconds": 33.12, "utc": "2026-12-23T10:52:27+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.26, "prompt_tokens": 1040, "completion_tokens": 83, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:52:33+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.44, "prompt_tokens": 641, "completion_tokens": 193, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:52:43+00:00"}
+{"pass": "A", "call": "row", "gene_name": "HAMP", "json_key": "sepsis_biomarker_clinic", "status": "ok", "seconds": 15.83, "utc": "2026-12-23T10:52:43+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.68, "prompt_tokens": 1076, "completion_tokens": 110, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:52:50+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.79, "prompt_tokens": 677, "completion_tokens": 219, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:53:02+00:00"}
+{"pass": "A", "call": "row", "gene_name": "HAMP", "json_key": "sepsis_circulating leukocytes immune", "status": "ok", "seconds": 18.56, "utc": "2026-12-23T10:53:02+00:00"}
+{"pass": "A", "call": "task", "seconds": 3.9, "prompt_tokens": 988, "completion_tokens": 57, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:53:06+00:00"}
+{"pass": "A", "call": "task", "seconds": 9.47, "prompt_tokens": 601, "completion_tokens": 174, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:53:15+00:00"}
+{"pass": "A", "call": "row", "gene_name": "HAMP", "json_key": "sepsis_drug", "status": "ok", "seconds": 13.48, "utc": "2026-12-23T10:53:15+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.58, "prompt_tokens": 1066, "completion_tokens": 98, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:53:21+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.33, "prompt_tokens": 644, "completion_tokens": 191, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:53:31+00:00"}
+{"pass": "A", "call": "row", "gene_name": "HAMP", "json_key": "sepsis_immune", "status": "ok", "seconds": 15.98, "utc": "2026-12-23T10:53:31+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.22, "prompt_tokens": 1083, "completion_tokens": 101, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:53:38+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.98, "prompt_tokens": 672, "completion_tokens": 203, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:53:49+00:00"}
+{"pass": "A", "call": "row", "gene_name": "HAMP", "json_key": "sepsis_organ", "status": "ok", "seconds": 17.29, "utc": "2026-12-23T10:53:49+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.78, "prompt_tokens": 790, "completion_tokens": 97, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:53:54+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.38, "prompt_tokens": 655, "completion_tokens": 251, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:54:08+00:00"}
+{"pass": "A", "call": "row", "gene_name": "HAMP", "json_key": "sepsis_pathogenesis", "status": "ok", "seconds": 19.24, "utc": "2026-12-23T10:54:08+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.79, "prompt_tokens": 859, "completion_tokens": 76, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:54:13+00:00"}
+{"pass": "A", "call": "task", "seconds": 8.93, "prompt_tokens": 645, "completion_tokens": 163, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:54:22+00:00"}
+{"pass": "A", "call": "row", "gene_name": "HAMP", "json_key": "sepsis_therapeutic", "status": "ok", "seconds": 13.86, "utc": "2026-12-23T10:54:22+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.68, "prompt_tokens": 1122, "completion_tokens": 69, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:54:27+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.39, "prompt_tokens": 700, "completion_tokens": 211, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:54:38+00:00"}
+{"pass": "A", "call": "row", "gene_name": "HLA-DQB1", "json_key": "sepsis_biomarker_blood", "status": "ok", "seconds": 16.27, "utc": "2026-12-23T10:54:38+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.28, "prompt_tokens": 1464, "completion_tokens": 95, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:54:44+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.59, "prompt_tokens": 695, "completion_tokens": 234, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:54:57+00:00"}
+{"pass": "A", "call": "row", "gene_name": "HLA-DQB1", "json_key": "sepsis_biomarker_clinic", "status": "ok", "seconds": 19.07, "utc": "2026-12-23T10:54:57+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.57, "prompt_tokens": 1052, "completion_tokens": 89, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:55:03+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.13, "prompt_tokens": 689, "completion_tokens": 225, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:55:15+00:00"}
+{"pass": "A", "call": "row", "gene_name": "HLA-DQB1", "json_key": "sepsis_circulating leukocytes immune", "status": "ok", "seconds": 17.82, "utc": "2026-12-23T10:55:15+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.4, "prompt_tokens": 1351, "completion_tokens": 80, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:55:20+00:00"}
+{"pass": "A", "call": "task", "seconds": 9.59, "prompt_tokens": 631, "completion_tokens": 176, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:55:30+00:00"}
+{"pass": "A", "call": "row", "gene_name": "HLA-DQB1", "json_key": "sepsis_drug", "status": "ok", "seconds": 15.16, "utc": "2026-12-23T10:55:30+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.47, "prompt_tokens": 1379, "completion_tokens": 101, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:55:37+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.85, "prompt_tokens": 684, "completion_tokens": 240, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:55:49+00:00"}
+{"pass": "A", "call": "row", "gene_name": "HLA-DQB1", "json_key": "sepsis_immune", "status": "ok", "seconds": 19.49, "utc": "2026-12-23T10:55:49+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.41, "prompt_tokens": 1126, "completion_tokens": 104, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:55:56+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.31, "prompt_tokens": 702, "completion_tokens": 249, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:56:09+00:00"}
+{"pass": "A", "call": "row", "gene_name": "HLA-DQB1", "json_key": "sepsis_organ", "status": "ok", "seconds": 19.87, "utc": "2026-12-23T10:56:09+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.0, "prompt_tokens": 1412, "completion_tokens": 90, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:56:15+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.5, "prompt_tokens": 757, "completion_tokens": 232, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:56:28+00:00"}
+{"pass": "A", "call": "row", "gene_name": "HLA-DQB1", "json_key": "sepsis_pathogenesis", "status": "ok", "seconds": 18.64, "utc": "2026-12-23T10:56:28+00:00"}
+{"pass": "A", "call": "task", "seconds": 7.33, "prompt_tokens": 977, "completion_tokens": 125, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:56:35+00:00"}
+{"pass": "A", "call": "task", "seconds": 8.61, "prompt_tokens": 698, "completion_tokens": 155, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:56:44+00:00"}
+{"pass": "A", "call": "row", "gene_name": "HLA-DQB1", "json_key": "sepsis_therapeutic", "status": "ok", "seconds": 16.1, "utc": "2026-12-23T10:56:44+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.51, "prompt_tokens": 876, "completion_tokens": 71, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:56:49+00:00"}
+{"pass": "A", "call": "task", "seconds": 14.04, "prompt_tokens": 650, "completion_tokens": 264, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:57:03+00:00"}
+{"pass": "A", "call": "row", "gene_name": "IL1R2", "json_key": "sepsis_biomarker_blood", "status": "ok", "seconds": 18.63, "utc": "2026-12-23T10:57:03+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.04, "prompt_tokens": 1106, "completion_tokens": 76, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:57:08+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.75, "prompt_tokens": 645, "completion_tokens": 199, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:57:19+00:00"}
+{"pass": "A", "call": "row", "gene_name": "IL1R2", "json_key": "sepsis_biomarker_clinic", "status": "ok", "seconds": 15.92, "utc": "2026-12-23T10:57:19+00:00"}
+{"pass": "A", "call": "task", "seconds": 22.42, "prompt_tokens": 1090, "completion_tokens": 422, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:57:41+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.01, "prompt_tokens": 629, "completion_tokens": 204, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:57:52+00:00"}
+{"pass": "A", "call": "row", "gene_name": "IL1R2", "json_key": "sepsis_circulating leukocytes immune", "status": "ok", "seconds": 33.6, "utc": "2026-12-23T10:57:52+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.22, "prompt_tokens": 1454, "completion_tokens": 75, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:57:58+00:00"}
+{"pass": "A", "call": "task", "seconds": 17.07, "prompt_tokens": 639, "completion_tokens": 324, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:58:15+00:00"}
+{"pass": "A", "call": "row", "gene_name": "IL1R2", "json_key": "sepsis_drug", "status": "ok", "seconds": 22.42, "utc": "2026-12-23T10:58:15+00:00"}
+{"pass": "A", "call": "task", "seconds": 23.04, "prompt_tokens": 1414, "completion_tokens": 427, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:58:38+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.03, "prompt_tokens": 651, "completion_tokens": 244, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:58:51+00:00"}
+{"pass": "A", "call": "row", "gene_name": "IL1R2", "json_key": "sepsis_immune", "status": "ok", "seconds": 36.3, "utc": "2026-12-23T10:58:51+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.06, "prompt_tokens": 1699, "completion_tokens": 67, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:58:56+00:00"}
+{"pass": "A", "call": "task", "seconds": 14.34, "prompt_tokens": 613, "completion_tokens": 270, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:59:11+00:00"}
+{"pass": "A", "call": "row", "gene_name": "IL1R2", "json_key": "sepsis_organ", "status": "ok", "seconds": 19.6, "utc": "2026-12-23T10:59:11+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.26, "prompt_tokens": 1684, "completion_tokens": 90, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:59:17+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.83, "prompt_tokens": 644, "completion_tokens": 260, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T10:59:31+00:00"}
+{"pass": "A", "call": "row", "gene_name": "IL1R2", "json_key": "sepsis_pathogenesis", "status": "ok", "seconds": 20.26, "utc": "2026-12-23T10:59:31+00:00"}
+{"pass": "A", "call": "task", "seconds": 26.81, "prompt_tokens": 1496, "completion_tokens": 500, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T10:59:58+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.5, "prompt_tokens": 655, "completion_tokens": 233, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:00:10+00:00"}
+{"pass": "A", "call": "row", "gene_name": "IL1R2", "json_key": "sepsis_therapeutic", "status": "ok", "seconds": 39.49, "utc": "2026-12-23T11:00:10+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.36, "prompt_tokens": 899, "completion_tokens": 87, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:00:16+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.24, "prompt_tokens": 658, "completion_tokens": 208, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:00:27+00:00"}
+{"pass": "A", "call": "row", "gene_name": "ITGB2", "json_key": "sepsis_biomarker_blood", "status": "ok", "seconds": 16.7, "utc": "2026-12-23T11:00:27+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.34, "prompt_tokens": 1108, "completion_tokens": 89, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:00:33+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.11, "prompt_tokens": 653, "completion_tokens": 206, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:00:44+00:00"}
+{"pass": "A", "call": "row", "gene_name": "ITGB2", "json_key": "sepsis_biomarker_clinic", "status": "ok", "seconds": 16.85, "utc": "2026-12-23T11:00:44+00:00"}
+{"pass": "A", "call": "task", "seconds": 7.31, "prompt_tokens": 1252, "completion_tokens": 120, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:00:51+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.91, "prompt_tokens": 706, "completion_tokens": 241, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:01:04+00:00"}
+{"pass": "A", "call": "row", "gene_name": "ITGB2", "json_key": "sepsis_circulating leukocytes immune", "status": "ok", "seconds": 20.34, "utc": "2026-12-23T11:01:04+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.12, "prompt_tokens": 1105, "completion_tokens": 59, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:01:08+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.88, "prompt_tokens": 649, "completion_tokens": 222, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:01:20+00:00"}
+{"pass": "A", "call": "row", "gene_name": "ITGB2", "json_key": "sepsis_drug", "status": "ok", "seconds": 16.1, "utc": "2026-12-23T11:01:20+00:00"}
+{"pass": "A", "call": "task", "seconds": 7.17, "prompt_tokens": 1247, "completion_tokens": 117, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:01:28+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.95, "prompt_tokens": 676, "completion_tokens": 222, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:01:40+00:00"}
+{"pass": "A", "call": "row", "gene_name": "ITGB2", "json_key": "sepsis_immune", "status": "ok", "seconds": 19.21, "utc": "2026-12-23T11:01:40+00:00"}
+{"pass": "A", "call": "task", "seconds": 7.24, "prompt_tokens": 1146, "completion_tokens": 121, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:01:47+00:00"}
+{"pass": "A", "call": "task", "seconds": 14.67, "prompt_tokens": 678, "completion_tokens": 276, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:02:02+00:00"}
+{"pass": "A", "call": "row", "gene_name": "ITGB2", "json_key": "sepsis_organ", "status": "ok", "seconds": 21.99, "utc": "2026-12-23T11:02:02+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.46, "prompt_tokens": 1132, "completion_tokens": 85, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:02:07+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.5, "prompt_tokens": 684, "completion_tokens": 253, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:02:21+00:00"}
+{"pass": "A", "call": "row", "gene_name": "ITGB2", "json_key": "sepsis_pathogenesis", "status": "ok", "seconds": 19.06, "utc": "2026-12-23T11:02:21+00:00"}
+{"pass": "A", "call": "task", "seconds": 3.97, "prompt_tokens": 1166, "completion_tokens": 64, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:02:25+00:00"}
+{"pass": "A", "call": "task", "seconds": 14.32, "prompt_tokens": 641, "completion_tokens": 270, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:02:39+00:00"}
+{"pass": "A", "call": "row", "gene_name": "ITGB2", "json_key": "sepsis_therapeutic", "status": "ok", "seconds": 18.38, "utc": "2026-12-23T11:02:39+00:00"}
+{"pass": "A", "call": "task", "seconds": 7.31, "prompt_tokens": 1287, "completion_tokens": 119, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:02:46+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.88, "prompt_tokens": 687, "completion_tokens": 200, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:02:57+00:00"}
+{"pass": "A", "call": "row", "gene_name": "OAS1", "json_key": "sepsis_biomarker_blood", "status": "ok", "seconds": 18.38, "utc": "2026-12-23T11:02:57+00:00"}
+{"pass": "A", "call": "task", "seconds": 7.58, "prompt_tokens": 2422, "completion_tokens": 104, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:03:05+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.27, "prompt_tokens": 683, "completion_tokens": 228, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:03:17+00:00"}
+{"pass": "A", "call": "row", "gene_name": "OAS1", "json_key": "sepsis_biomarker_clinic", "status": "ok", "seconds": 20.07, "utc": "2026-12-23T11:03:17+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.13, "prompt_tokens": 1171, "completion_tokens": 78, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:03:23+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.4, "prompt_tokens": 666, "completion_tokens": 251, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:03:36+00:00"}
+{"pass": "A", "call": "row", "gene_name": "OAS1", "json_key": "sepsis_circulating leukocytes immune", "status": "ok", "seconds": 18.71, "utc": "2026-12-23T11:03:36+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.17, "prompt_tokens": 1815, "completion_tokens": 67, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:03:41+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.85, "prompt_tokens": 613, "completion_tokens": 201, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:03:52+00:00"}
+{"pass": "A", "call": "row", "gene_name": "OAS1", "json_key": "sepsis_drug", "status": "ok", "seconds": 16.22, "utc": "2026-12-23T11:03:52+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.01, "prompt_tokens": 1435, "completion_tokens": 71, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:03:58+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.97, "prompt_tokens": 719, "completion_tokens": 241, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:04:11+00:00"}
+{"pass": "A", "call": "row", "gene_name": "OAS1", "json_key": "sepsis_immune", "status": "ok", "seconds": 18.18, "utc": "2026-12-23T11:04:11+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.05, "prompt_tokens": 1465, "completion_tokens": 90, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:04:17+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.06, "prompt_tokens": 742, "completion_tokens": 243, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:04:30+00:00"}
+{"pass": "A", "call": "row", "gene_name": "OAS1", "json_key": "sepsis_organ", "status": "ok", "seconds": 19.31, "utc": "2026-12-23T11:04:30+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.11, "prompt_tokens": 1453, "completion_tokens": 72, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:04:35+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.44, "prompt_tokens": 713, "completion_tokens": 231, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:04:48+00:00"}
+{"pass": "A", "call": "row", "gene_name": "OAS1", "json_key": "sepsis_pathogenesis", "status": "ok", "seconds": 17.73, "utc": "2026-12-23T11:04:48+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.38, "prompt_tokens": 2122, "completion_tokens": 84, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:04:54+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.55, "prompt_tokens": 619, "completion_tokens": 195, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:05:05+00:00"}
+{"pass": "A", "call": "row", "gene_name": "OAS1", "json_key": "sepsis_therapeutic", "status": "ok", "seconds": 17.15, "utc": "2026-12-23T11:05:05+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.02, "prompt_tokens": 1060, "completion_tokens": 98, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:05:11+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.3, "prompt_tokens": 693, "completion_tokens": 208, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:05:22+00:00"}
+{"pass": "A", "call": "row", "gene_name": "PIK3CG", "json_key": "sepsis_biomarker_blood", "status": "ok", "seconds": 17.46, "utc": "2026-12-23T11:05:22+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.12, "prompt_tokens": 1160, "completion_tokens": 77, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:05:27+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.61, "prompt_tokens": 649, "completion_tokens": 196, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:05:38+00:00"}
+{"pass": "A", "call": "row", "gene_name": "PIK3CG", "json_key": "sepsis_biomarker_clinic", "status": "ok", "seconds": 15.89, "utc": "2026-12-23T11:05:38+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.66, "prompt_tokens": 1138, "completion_tokens": 89, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:05:44+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.12, "prompt_tokens": 738, "completion_tokens": 244, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:05:57+00:00"}
+{"pass": "A", "call": "row", "gene_name": "PIK3CG", "json_key": "sepsis_circulating leukocytes immune", "status": "ok", "seconds": 18.94, "utc": "2026-12-23T11:05:57+00:00"}
+{"pass": "A", "call": "task", "seconds": 31.05, "prompt_tokens": 1113, "completion_tokens": 593, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:06:28+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.23, "prompt_tokens": 647, "completion_tokens": 208, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:06:39+00:00"}
+{"pass": "A", "call": "row", "gene_name": "PIK3CG", "json_key": "sepsis_drug", "status": "ok", "seconds": 42.45, "utc": "2026-12-23T11:06:39+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.27, "prompt_tokens": 966, "completion_tokens": 83, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:06:45+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.85, "prompt_tokens": 731, "completion_tokens": 239, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:06:58+00:00"}
+{"pass": "A", "call": "row", "gene_name": "PIK3CG", "json_key": "sepsis_immune", "status": "ok", "seconds": 18.28, "utc": "2026-12-23T11:06:58+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.94, "prompt_tokens": 1134, "completion_tokens": 94, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:07:04+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.7, "prompt_tokens": 701, "completion_tokens": 197, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:07:15+00:00"}
+{"pass": "A", "call": "row", "gene_name": "PIK3CG", "json_key": "sepsis_organ", "status": "ok", "seconds": 16.82, "utc": "2026-12-23T11:07:15+00:00"}
+{"pass": "A", "call": "task", "seconds": 9.4, "prompt_tokens": 1114, "completion_tokens": 164, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:07:24+00:00"}
+{"pass": "A", "call": "task", "seconds": 15.44, "prompt_tokens": 783, "completion_tokens": 289, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:07:40+00:00"}
+{"pass": "A", "call": "row", "gene_name": "PIK3CG", "json_key": "sepsis_pathogenesis", "status": "ok", "seconds": 25.02, "utc": "2026-12-23T11:07:40+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.56, "prompt_tokens": 1026, "completion_tokens": 109, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:07:46+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.72, "prompt_tokens": 658, "completion_tokens": 218, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:07:58+00:00"}
+{"pass": "A", "call": "row", "gene_name": "PIK3CG", "json_key": "sepsis_therapeutic", "status": "ok", "seconds": 18.5, "utc": "2026-12-23T11:07:58+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.87, "prompt_tokens": 1090, "completion_tokens": 74, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:08:03+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.71, "prompt_tokens": 618, "completion_tokens": 218, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:08:15+00:00"}
+{"pass": "A", "call": "row", "gene_name": "PON1", "json_key": "sepsis_biomarker_blood", "status": "ok", "seconds": 16.67, "utc": "2026-12-23T11:08:15+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.13, "prompt_tokens": 1229, "completion_tokens": 76, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:08:20+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.54, "prompt_tokens": 627, "completion_tokens": 195, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:08:31+00:00"}
+{"pass": "A", "call": "row", "gene_name": "PON1", "json_key": "sepsis_biomarker_clinic", "status": "ok", "seconds": 15.8, "utc": "2026-12-23T11:08:31+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.01, "prompt_tokens": 809, "completion_tokens": 102, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:08:37+00:00"}
+{"pass": "A", "call": "task", "seconds": 9.17, "prompt_tokens": 692, "completion_tokens": 166, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:08:46+00:00"}
+{"pass": "A", "call": "row", "gene_name": "PON1", "json_key": "sepsis_circulating leukocytes immune", "status": "ok", "seconds": 15.32, "utc": "2026-12-23T11:08:46+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.0, "prompt_tokens": 878, "completion_tokens": 60, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:08:50+00:00"}
+{"pass": "A", "call": "task", "seconds": 8.78, "prompt_tokens": 606, "completion_tokens": 161, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:08:59+00:00"}
+{"pass": "A", "call": "row", "gene_name": "PON1", "json_key": "sepsis_drug", "status": "ok", "seconds": 12.9, "utc": "2026-12-23T11:08:59+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.74, "prompt_tokens": 1117, "completion_tokens": 110, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:09:06+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.33, "prompt_tokens": 671, "completion_tokens": 230, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:09:18+00:00"}
+{"pass": "A", "call": "row", "gene_name": "PON1", "json_key": "sepsis_immune", "status": "ok", "seconds": 19.2, "utc": "2026-12-23T11:09:18+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.69, "prompt_tokens": 1199, "completion_tokens": 88, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:09:24+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.73, "prompt_tokens": 694, "completion_tokens": 197, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:09:35+00:00"}
+{"pass": "A", "call": "row", "gene_name": "PON1", "json_key": "sepsis_organ", "status": "ok", "seconds": 16.64, "utc": "2026-12-23T11:09:35+00:00"}
+{"pass": "A", "call": "task", "seconds": 16.45, "prompt_tokens": 1151, "completion_tokens": 303, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:09:51+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.28, "prompt_tokens": 668, "completion_tokens": 209, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:10:03+00:00"}
+{"pass": "A", "call": "row", "gene_name": "PON1", "json_key": "sepsis_pathogenesis", "status": "ok", "seconds": 27.89, "utc": "2026-12-23T11:10:03+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.7, "prompt_tokens": 904, "completion_tokens": 94, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:10:08+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.91, "prompt_tokens": 635, "completion_tokens": 222, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:10:20+00:00"}
+{"pass": "A", "call": "row", "gene_name": "PON1", "json_key": "sepsis_therapeutic", "status": "ok", "seconds": 17.73, "utc": "2026-12-23T11:10:20+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.95, "prompt_tokens": 1489, "completion_tokens": 108, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:10:27+00:00"}
+{"pass": "A", "call": "task", "seconds": 16.08, "prompt_tokens": 676, "completion_tokens": 304, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:10:44+00:00"}
+{"pass": "A", "call": "row", "gene_name": "S100A9", "json_key": "sepsis_biomarker_blood", "status": "ok", "seconds": 23.24, "utc": "2026-12-23T11:10:44+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.94, "prompt_tokens": 1556, "completion_tokens": 106, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:10:51+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.34, "prompt_tokens": 700, "completion_tokens": 249, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:11:04+00:00"}
+{"pass": "A", "call": "row", "gene_name": "S100A9", "json_key": "sepsis_biomarker_clinic", "status": "ok", "seconds": 20.5, "utc": "2026-12-23T11:11:04+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.92, "prompt_tokens": 1144, "completion_tokens": 94, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:11:10+00:00"}
+{"pass": "A", "call": "task", "seconds": 14.74, "prompt_tokens": 713, "completion_tokens": 277, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:11:25+00:00"}
+{"pass": "A", "call": "row", "gene_name": "S100A9", "json_key": "sepsis_circulating leukocytes immune", "status": "ok", "seconds": 20.83, "utc": "2026-12-23T11:11:25+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.53, "prompt_tokens": 1173, "completion_tokens": 86, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:11:31+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.37, "prompt_tokens": 635, "completion_tokens": 211, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:11:42+00:00"}
+{"pass": "A", "call": "row", "gene_name": "S100A9", "json_key": "sepsis_drug", "status": "ok", "seconds": 17.04, "utc": "2026-12-23T11:11:42+00:00"}
+{"pass": "A", "call": "task", "seconds": 9.05, "prompt_tokens": 1081, "completion_tokens": 157, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:11:51+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.32, "prompt_tokens": 788, "completion_tokens": 247, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:12:04+00:00"}
+{"pass": "A", "call": "row", "gene_name": "S100A9", "json_key": "sepsis_immune", "status": "ok", "seconds": 22.52, "utc": "2026-12-23T11:12:04+00:00"}
+{"pass": "A", "call": "task", "seconds": 23.11, "prompt_tokens": 1061, "completion_tokens": 437, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:12:28+00:00"}
+{"pass": "A", "call": "task", "seconds": 18.92, "prompt_tokens": 741, "completion_tokens": 359, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:12:47+00:00"}
+{"pass": "A", "call": "row", "gene_name": "S100A9", "json_key": "sepsis_organ", "status": "ok", "seconds": 42.18, "utc": "2026-12-23T11:12:47+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.44, "prompt_tokens": 1074, "completion_tokens": 104, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:12:53+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.15, "prompt_tokens": 723, "completion_tokens": 245, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:13:06+00:00"}
+{"pass": "A", "call": "row", "gene_name": "S100A9", "json_key": "sepsis_pathogenesis", "status": "ok", "seconds": 19.74, "utc": "2026-12-23T11:13:06+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.97, "prompt_tokens": 1146, "completion_tokens": 114, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:13:14+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.54, "prompt_tokens": 677, "completion_tokens": 214, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:13:25+00:00"}
+{"pass": "A", "call": "row", "gene_name": "S100A9", "json_key": "sepsis_therapeutic", "status": "ok", "seconds": 18.68, "utc": "2026-12-23T11:13:25+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.59, "prompt_tokens": 720, "completion_tokens": 75, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:13:30+00:00"}
+{"pass": "A", "call": "task", "seconds": 14.85, "prompt_tokens": 670, "completion_tokens": 280, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:13:45+00:00"}
+{"pass": "A", "call": "row", "gene_name": "SERPING1", "json_key": "sepsis_biomarker_blood", "status": "ok", "seconds": 19.51, "utc": "2026-12-23T11:13:45+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.34, "prompt_tokens": 852, "completion_tokens": 110, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:13:51+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.62, "prompt_tokens": 667, "completion_tokens": 256, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:14:05+00:00"}
+{"pass": "A", "call": "row", "gene_name": "SERPING1", "json_key": "sepsis_biomarker_clinic", "status": "ok", "seconds": 20.08, "utc": "2026-12-23T11:14:05+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.13, "prompt_tokens": 1189, "completion_tokens": 100, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:14:11+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.81, "prompt_tokens": 702, "completion_tokens": 219, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:14:23+00:00"}
+{"pass": "A", "call": "row", "gene_name": "SERPING1", "json_key": "sepsis_circulating leukocytes immune", "status": "ok", "seconds": 18.02, "utc": "2026-12-23T11:14:23+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.8, "prompt_tokens": 728, "completion_tokens": 79, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:14:28+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.24, "prompt_tokens": 696, "completion_tokens": 227, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:14:40+00:00"}
+{"pass": "A", "call": "row", "gene_name": "SERPING1", "json_key": "sepsis_drug", "status": "ok", "seconds": 17.14, "utc": "2026-12-23T11:14:40+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.21, "prompt_tokens": 1084, "completion_tokens": 84, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:14:45+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.43, "prompt_tokens": 669, "completion_tokens": 192, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:14:56+00:00"}
+{"pass": "A", "call": "row", "gene_name": "SERPING1", "json_key": "sepsis_immune", "status": "ok", "seconds": 15.72, "utc": "2026-12-23T11:14:56+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.67, "prompt_tokens": 958, "completion_tokens": 95, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:15:01+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.75, "prompt_tokens": 687, "completion_tokens": 218, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:15:13+00:00"}
+{"pass": "A", "call": "row", "gene_name": "SERPING1", "json_key": "sepsis_organ", "status": "ok", "seconds": 17.52, "utc": "2026-12-23T11:15:13+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.62, "prompt_tokens": 818, "completion_tokens": 114, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:15:20+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.95, "prompt_tokens": 728, "completion_tokens": 241, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:15:33+00:00"}
+{"pass": "A", "call": "row", "gene_name": "SERPING1", "json_key": "sepsis_pathogenesis", "status": "ok", "seconds": 19.66, "utc": "2026-12-23T11:15:33+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.57, "prompt_tokens": 777, "completion_tokens": 93, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:15:38+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.67, "prompt_tokens": 678, "completion_tokens": 257, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:15:52+00:00"}
+{"pass": "A", "call": "row", "gene_name": "SERPING1", "json_key": "sepsis_therapeutic", "status": "ok", "seconds": 19.31, "utc": "2026-12-23T11:15:52+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.07, "prompt_tokens": 809, "completion_tokens": 83, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:15:57+00:00"}
+{"pass": "A", "call": "task", "seconds": 15.81, "prompt_tokens": 656, "completion_tokens": 299, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:16:13+00:00"}
+{"pass": "A", "call": "row", "gene_name": "SIRT3", "json_key": "sepsis_biomarker_blood", "status": "ok", "seconds": 20.99, "utc": "2026-12-23T11:16:13+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.94, "prompt_tokens": 1335, "completion_tokens": 70, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:16:18+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.25, "prompt_tokens": 615, "completion_tokens": 249, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:16:31+00:00"}
+{"pass": "A", "call": "row", "gene_name": "SIRT3", "json_key": "sepsis_biomarker_clinic", "status": "ok", "seconds": 18.36, "utc": "2026-12-23T11:16:31+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.67, "prompt_tokens": 883, "completion_tokens": 94, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:16:37+00:00"}
+{"pass": "A", "call": "task", "seconds": 14.75, "prompt_tokens": 659, "completion_tokens": 278, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:16:52+00:00"}
+{"pass": "A", "call": "row", "gene_name": "SIRT3", "json_key": "sepsis_circulating leukocytes immune", "status": "ok", "seconds": 20.58, "utc": "2026-12-23T11:16:52+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.29, "prompt_tokens": 1985, "completion_tokens": 65, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:16:57+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.23, "prompt_tokens": 650, "completion_tokens": 248, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:17:11+00:00"}
+{"pass": "A", "call": "row", "gene_name": "SIRT3", "json_key": "sepsis_drug", "status": "ok", "seconds": 18.75, "utc": "2026-12-23T11:17:11+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.38, "prompt_tokens": 1386, "completion_tokens": 98, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:17:17+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.11, "prompt_tokens": 649, "completion_tokens": 186, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:17:27+00:00"}
+{"pass": "A", "call": "row", "gene_name": "SIRT3", "json_key": "sepsis_immune", "status": "ok", "seconds": 16.72, "utc": "2026-12-23T11:17:27+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.5, "prompt_tokens": 826, "completion_tokens": 71, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:17:32+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.2, "prompt_tokens": 632, "completion_tokens": 228, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:17:44+00:00"}
+{"pass": "A", "call": "row", "gene_name": "SIRT3", "json_key": "sepsis_organ", "status": "ok", "seconds": 16.87, "utc": "2026-12-23T11:17:44+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.98, "prompt_tokens": 766, "completion_tokens": 101, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:17:50+00:00"}
+{"pass": "A", "call": "task", "seconds": 14.18, "prompt_tokens": 701, "completion_tokens": 266, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:18:05+00:00"}
+{"pass": "A", "call": "row", "gene_name": "SIRT3", "json_key": "sepsis_pathogenesis", "status": "ok", "seconds": 20.32, "utc": "2026-12-23T11:18:05+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.93, "prompt_tokens": 1987, "completion_tokens": 58, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:18:10+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.15, "prompt_tokens": 616, "completion_tokens": 187, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:18:20+00:00"}
+{"pass": "A", "call": "row", "gene_name": "SIRT3", "json_key": "sepsis_therapeutic", "status": "ok", "seconds": 15.3, "utc": "2026-12-23T11:18:20+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.82, "prompt_tokens": 1088, "completion_tokens": 92, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:18:26+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.79, "prompt_tokens": 634, "completion_tokens": 200, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:18:37+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TLR6", "json_key": "sepsis_biomarker_blood", "status": "ok", "seconds": 16.68, "utc": "2026-12-23T11:18:37+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.32, "prompt_tokens": 1139, "completion_tokens": 82, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:18:42+00:00"}
+{"pass": "A", "call": "task", "seconds": 9.68, "prompt_tokens": 671, "completion_tokens": 177, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:18:52+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TLR6", "json_key": "sepsis_biomarker_clinic", "status": "ok", "seconds": 15.13, "utc": "2026-12-23T11:18:52+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.08, "prompt_tokens": 1080, "completion_tokens": 58, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:18:56+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.68, "prompt_tokens": 628, "completion_tokens": 257, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:19:10+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TLR6", "json_key": "sepsis_circulating leukocytes immune", "status": "ok", "seconds": 17.86, "utc": "2026-12-23T11:19:10+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.53, "prompt_tokens": 1406, "completion_tokens": 82, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:19:15+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.57, "prompt_tokens": 641, "completion_tokens": 195, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:19:26+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TLR6", "json_key": "sepsis_drug", "status": "ok", "seconds": 16.28, "utc": "2026-12-23T11:19:26+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.93, "prompt_tokens": 1167, "completion_tokens": 94, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:19:32+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.02, "prompt_tokens": 701, "completion_tokens": 243, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:19:45+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TLR6", "json_key": "sepsis_immune", "status": "ok", "seconds": 19.07, "utc": "2026-12-23T11:19:45+00:00"}
+{"pass": "A", "call": "task", "seconds": 3.97, "prompt_tokens": 687, "completion_tokens": 63, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:19:49+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.94, "prompt_tokens": 655, "completion_tokens": 262, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:20:03+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TLR6", "json_key": "sepsis_organ", "status": "ok", "seconds": 18.02, "utc": "2026-12-23T11:20:03+00:00"}
+{"pass": "A", "call": "task", "seconds": 3.81, "prompt_tokens": 773, "completion_tokens": 61, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:20:07+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.39, "prompt_tokens": 639, "completion_tokens": 192, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:20:17+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TLR6", "json_key": "sepsis_pathogenesis", "status": "ok", "seconds": 14.31, "utc": "2026-12-23T11:20:17+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.96, "prompt_tokens": 1037, "completion_tokens": 79, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:20:22+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.68, "prompt_tokens": 716, "completion_tokens": 216, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:20:34+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TLR6", "json_key": "sepsis_therapeutic", "status": "ok", "seconds": 16.75, "utc": "2026-12-23T11:20:34+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.02, "prompt_tokens": 1154, "completion_tokens": 76, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:20:39+00:00"}
+{"pass": "A", "call": "task", "seconds": 9.45, "prompt_tokens": 630, "completion_tokens": 173, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:20:49+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TNFRSF12A", "json_key": "sepsis_biomarker_blood", "status": "ok", "seconds": 14.6, "utc": "2026-12-23T11:20:49+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.93, "prompt_tokens": 1053, "completion_tokens": 96, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:20:55+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.93, "prompt_tokens": 660, "completion_tokens": 202, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:21:06+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TNFRSF12A", "json_key": "sepsis_biomarker_clinic", "status": "ok", "seconds": 16.98, "utc": "2026-12-23T11:21:06+00:00"}
+{"pass": "A", "call": "task", "seconds": 7.68, "prompt_tokens": 1244, "completion_tokens": 127, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:21:13+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.69, "prompt_tokens": 662, "completion_tokens": 237, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:21:26+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TNFRSF12A", "json_key": "sepsis_circulating leukocytes immune", "status": "ok", "seconds": 20.5, "utc": "2026-12-23T11:21:26+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.87, "prompt_tokens": 1139, "completion_tokens": 84, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:21:31+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.05, "prompt_tokens": 629, "completion_tokens": 225, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:21:43+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TNFRSF12A", "json_key": "sepsis_drug", "status": "ok", "seconds": 17.03, "utc": "2026-12-23T11:21:43+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.53, "prompt_tokens": 1189, "completion_tokens": 76, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:21:48+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.43, "prompt_tokens": 689, "completion_tokens": 231, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:22:00+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TNFRSF12A", "json_key": "sepsis_immune", "status": "ok", "seconds": 17.12, "utc": "2026-12-23T11:22:00+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.02, "prompt_tokens": 999, "completion_tokens": 78, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:22:05+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.87, "prompt_tokens": 655, "completion_tokens": 241, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:22:18+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TNFRSF12A", "json_key": "sepsis_organ", "status": "ok", "seconds": 18.04, "utc": "2026-12-23T11:22:18+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.33, "prompt_tokens": 985, "completion_tokens": 93, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:22:24+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.91, "prompt_tokens": 667, "completion_tokens": 202, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:22:35+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TNFRSF12A", "json_key": "sepsis_pathogenesis", "status": "ok", "seconds": 16.36, "utc": "2026-12-23T11:22:35+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.47, "prompt_tokens": 1033, "completion_tokens": 87, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:22:40+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.22, "prompt_tokens": 697, "completion_tokens": 207, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:22:52+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TNFRSF12A", "json_key": "sepsis_therapeutic", "status": "ok", "seconds": 16.86, "utc": "2026-12-23T11:22:52+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.1, "prompt_tokens": 936, "completion_tokens": 181, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:23:02+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.39, "prompt_tokens": 705, "completion_tokens": 250, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:23:15+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TRPM2", "json_key": "sepsis_biomarker_blood", "status": "ok", "seconds": 23.66, "utc": "2026-12-23T11:23:15+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.23, "prompt_tokens": 1744, "completion_tokens": 89, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:23:22+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.05, "prompt_tokens": 691, "completion_tokens": 223, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:23:34+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TRPM2", "json_key": "sepsis_biomarker_clinic", "status": "ok", "seconds": 18.52, "utc": "2026-12-23T11:23:34+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.57, "prompt_tokens": 1051, "completion_tokens": 89, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:23:40+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.42, "prompt_tokens": 669, "completion_tokens": 192, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:23:50+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TRPM2", "json_key": "sepsis_circulating leukocytes immune", "status": "ok", "seconds": 16.16, "utc": "2026-12-23T11:23:50+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.72, "prompt_tokens": 2104, "completion_tokens": 92, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:23:57+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.91, "prompt_tokens": 651, "completion_tokens": 261, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:24:11+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TRPM2", "json_key": "sepsis_drug", "status": "ok", "seconds": 20.88, "utc": "2026-12-23T11:24:11+00:00"}
+{"pass": "A", "call": "task", "seconds": 44.85, "prompt_tokens": 1070, "completion_tokens": 868, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:24:56+00:00"}
+{"pass": "A", "call": "task", "seconds": 14.84, "prompt_tokens": 676, "completion_tokens": 279, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:25:11+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TRPM2", "json_key": "sepsis_immune", "status": "ok", "seconds": 59.91, "utc": "2026-12-23T11:25:11+00:00"}
+{"pass": "A", "call": "task", "seconds": 36.56, "prompt_tokens": 1054, "completion_tokens": 712, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:25:47+00:00"}
+{"pass": "A", "call": "task", "seconds": 20.2, "prompt_tokens": 720, "completion_tokens": 385, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:26:08+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TRPM2", "json_key": "sepsis_organ", "status": "ok", "seconds": 56.97, "utc": "2026-12-23T11:26:08+00:00"}
+{"pass": "A", "call": "task", "seconds": 36.14, "prompt_tokens": 1055, "completion_tokens": 704, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:26:44+00:00"}
+{"pass": "A", "call": "task", "seconds": 14.34, "prompt_tokens": 679, "completion_tokens": 270, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:26:58+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TRPM2", "json_key": "sepsis_pathogenesis", "status": "ok", "seconds": 50.7, "utc": "2026-12-23T11:26:58+00:00"}
+{"pass": "A", "call": "task", "seconds": 7.63, "prompt_tokens": 2413, "completion_tokens": 104, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:27:06+00:00"}
+{"pass": "A", "call": "task", "seconds": 17.82, "prompt_tokens": 671, "completion_tokens": 339, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:27:24+00:00"}
+{"pass": "A", "call": "row", "gene_name": "TRPM2", "json_key": "sepsis_therapeutic", "status": "ok", "seconds": 25.68, "utc": "2026-12-23T11:27:24+00:00"}
+{"pass": "A", "call": "task", "seconds": 5.13, "prompt_tokens": 863, "completion_tokens": 83, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:27:29+00:00"}
+{"pass": "A", "call": "task", "seconds": 11.77, "prompt_tokens": 640, "completion_tokens": 219, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:27:41+00:00"}
+{"pass": "A", "call": "row", "gene_name": "VIM", "json_key": "sepsis_biomarker_blood", "status": "ok", "seconds": 17.05, "utc": "2026-12-23T11:27:41+00:00"}
+{"pass": "A", "call": "task", "seconds": 4.4, "prompt_tokens": 972, "completion_tokens": 66, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:27:46+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.43, "prompt_tokens": 652, "completion_tokens": 193, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:27:56+00:00"}
+{"pass": "A", "call": "row", "gene_name": "VIM", "json_key": "sepsis_biomarker_clinic", "status": "ok", "seconds": 15.0, "utc": "2026-12-23T11:27:56+00:00"}
+{"pass": "A", "call": "task", "seconds": 6.4, "prompt_tokens": 1119, "completion_tokens": 104, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:28:03+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.7, "prompt_tokens": 693, "completion_tokens": 256, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:28:16+00:00"}
+{"pass": "A", "call": "row", "gene_name": "VIM", "json_key": "sepsis_circulating leukocytes immune", "status": "ok", "seconds": 20.26, "utc": "2026-12-23T11:28:16+00:00"}
+{"pass": "A", "call": "task", "seconds": 14.7, "prompt_tokens": 1095, "completion_tokens": 269, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:28:31+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.96, "prompt_tokens": 617, "completion_tokens": 203, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:28:42+00:00"}
+{"pass": "A", "call": "row", "gene_name": "VIM", "json_key": "sepsis_drug", "status": "ok", "seconds": 25.79, "utc": "2026-12-23T11:28:42+00:00"}
+{"pass": "A", "call": "task", "seconds": 20.79, "prompt_tokens": 1107, "completion_tokens": 390, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:29:03+00:00"}
+{"pass": "A", "call": "task", "seconds": 12.89, "prompt_tokens": 655, "completion_tokens": 241, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:29:16+00:00"}
+{"pass": "A", "call": "row", "gene_name": "VIM", "json_key": "sepsis_immune", "status": "ok", "seconds": 33.8, "utc": "2026-12-23T11:29:16+00:00"}
+{"pass": "A", "call": "task", "seconds": 21.33, "prompt_tokens": 1112, "completion_tokens": 410, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:29:37+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.7, "prompt_tokens": 686, "completion_tokens": 257, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:29:51+00:00"}
+{"pass": "A", "call": "row", "gene_name": "VIM", "json_key": "sepsis_organ", "status": "ok", "seconds": 35.14, "utc": "2026-12-23T11:29:51+00:00"}
+{"pass": "A", "call": "task", "seconds": 21.95, "prompt_tokens": 1069, "completion_tokens": 413, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:30:13+00:00"}
+{"pass": "A", "call": "task", "seconds": 14.49, "prompt_tokens": 756, "completion_tokens": 271, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:30:28+00:00"}
+{"pass": "A", "call": "row", "gene_name": "VIM", "json_key": "sepsis_pathogenesis", "status": "ok", "seconds": 36.54, "utc": "2026-12-23T11:30:28+00:00"}
+{"pass": "A", "call": "task", "seconds": 13.97, "prompt_tokens": 1006, "completion_tokens": 256, "prompt_head": "You are a scientific research assistant. Your task is to evaluate the scientific", "utc": "2026-12-23T11:30:42+00:00"}
+{"pass": "A", "call": "task", "seconds": 10.68, "prompt_tokens": 610, "completion_tokens": 198, "prompt_head": "\nYou are an expert scientific assistant.\n\nYou must analyze a scientific question", "utc": "2026-12-23T11:30:52+00:00"}
+{"pass": "A", "call": "row", "gene_name": "VIM", "json_key": "sepsis_therapeutic", "status": "ok", "seconds": 24.81, "utc": "2026-12-23T11:30:53+00:00"}
+{"pass": "B", "call": "row", "gene_name": "ADAM10", "json_key": "sepsis_biomarker_blood", "status": "Pass", "seconds": 45.17, "utc": "2026-12-23T11:31:43+00:00"}
+{"pass": "B", "call": "row", "gene_name": "ADAM10", "json_key": "sepsis_biomarker_clinic", "status": "Fail", "seconds": 2.49, "utc": "2026-12-23T11:31:46+00:00"}
+{"pass": "B", "call": "row", "gene_name": "ADAM10", "json_key": "sepsis_circulating_leukocytes_immune", "status": "Fail", "seconds": 2.38, "utc": "2026-12-23T11:31:48+00:00"}
+{"pass": "B", "call": "row", "gene_name": "ADAM10", "json_key": "sepsis_drug", "status": "Fail", "seconds": 1.87, "utc": "2026-12-23T11:31:50+00:00"}
+{"pass": "B", "call": "row", "gene_name": "ADAM10", "json_key": "sepsis_immune", "status": "Pass", "seconds": 1.96, "utc": "2026-12-23T11:31:52+00:00"}
+{"pass": "B", "call": "row", "gene_name": "ADAM10", "json_key": "sepsis_organ", "status": "Pass", "seconds": 4.07, "utc": "2026-12-23T11:31:56+00:00"}
+{"pass": "B", "call": "row", "gene_name": "ADAM10", "json_key": "sepsis_pathogenesis", "status": "Pass", "seconds": 2.49, "utc": "2026-12-23T11:31:58+00:00"}
+{"pass": "B", "call": "row", "gene_name": "ADAM10", "json_key": "sepsis_therapeutic", "status": "Pass", "seconds": 2.03, "utc": "2026-12-23T11:32:00+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD24", "json_key": "sepsis_biomarker_blood", "status": "Fail", "seconds": 1.88, "utc": "2026-12-23T11:32:02+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD24", "json_key": "sepsis_biomarker_clinic", "status": "Fail", "seconds": 3.8, "utc": "2026-12-23T11:32:06+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD24", "json_key": "sepsis_circulating_leukocytes_immune", "status": "Fail", "seconds": 2.84, "utc": "2026-12-23T11:32:09+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD24", "json_key": "sepsis_drug", "status": "Fail", "seconds": 2.07, "utc": "2026-12-23T11:32:11+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD24", "json_key": "sepsis_immune", "status": "Fail", "seconds": 2.42, "utc": "2026-12-23T11:32:13+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD24", "json_key": "sepsis_organ", "status": "Fail", "seconds": 1.95, "utc": "2026-12-23T11:32:15+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD24", "json_key": "sepsis_pathogenesis", "status": "Pass", "seconds": 19.29, "utc": "2026-12-23T11:32:35+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD24", "json_key": "sepsis_therapeutic", "status": "Pass", "seconds": 8.7, "utc": "2026-12-23T11:32:43+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD59", "json_key": "sepsis_biomarker_blood", "status": "Fail", "seconds": 2.28, "utc": "2026-12-23T11:32:46+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD59", "json_key": "sepsis_biomarker_clinic", "status": "Fail", "seconds": 2.31, "utc": "2026-12-23T11:32:48+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD59", "json_key": "sepsis_circulating_leukocytes_immune", "status": "Fail", "seconds": 2.2, "utc": "2026-12-23T11:32:50+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD59", "json_key": "sepsis_drug", "status": "Fail", "seconds": 2.28, "utc": "2026-12-23T11:32:53+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD59", "json_key": "sepsis_immune", "status": "Fail", "seconds": 2.45, "utc": "2026-12-23T11:32:55+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD59", "json_key": "sepsis_organ", "status": "Fail", "seconds": 1.52, "utc": "2026-12-23T11:32:57+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD59", "json_key": "sepsis_pathogenesis", "status": "Fail", "seconds": 1.9, "utc": "2026-12-23T11:32:58+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD59", "json_key": "sepsis_therapeutic", "status": "Fail", "seconds": 2.74, "utc": "2026-12-23T11:33:01+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD83", "json_key": "sepsis_biomarker_blood", "status": "Fail", "seconds": 3.1, "utc": "2026-12-23T11:33:04+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD83", "json_key": "sepsis_biomarker_clinic", "status": "Fail", "seconds": 1.1, "utc": "2026-12-23T11:33:05+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD83", "json_key": "sepsis_circulating_leukocytes_immune", "status": "Fail", "seconds": 1.49, "utc": "2026-12-23T11:33:07+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD83", "json_key": "sepsis_drug", "status": "Fail", "seconds": 2.27, "utc": "2026-12-23T11:33:09+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD83", "json_key": "sepsis_immune", "status": "Fail", "seconds": 2.83, "utc": "2026-12-23T11:33:12+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD83", "json_key": "sepsis_organ", "status": "Fail", "seconds": 1.72, "utc": "2026-12-23T11:33:14+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD83", "json_key": "sepsis_pathogenesis", "status": "Fail", "seconds": 2.53, "utc": "2026-12-23T11:33:16+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CD83", "json_key": "sepsis_therapeutic", "status": "Fail", "seconds": 1.49, "utc": "2026-12-23T11:33:18+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CEACAM1", "json_key": "sepsis_biomarker_blood", "status": "Fail", "seconds": 3.14, "utc": "2026-12-23T11:33:21+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CEACAM1", "json_key": "sepsis_biomarker_clinic", "status": "Fail", "seconds": 2.5, "utc": "2026-12-23T11:33:23+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CEACAM1", "json_key": "sepsis_circulating_leukocytes_immune", "status": "Fail", "seconds": 2.54, "utc": "2026-12-23T11:33:26+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CEACAM1", "json_key": "sepsis_drug", "status": "Fail", "seconds": 2.03, "utc": "2026-12-23T11:33:28+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CEACAM1", "json_key": "sepsis_immune", "status": "Fail", "seconds": 2.06, "utc": "2026-12-23T11:33:30+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CEACAM1", "json_key": "sepsis_organ", "status": "Fail", "seconds": 1.95, "utc": "2026-12-23T11:33:32+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CEACAM1", "json_key": "sepsis_pathogenesis", "status": "Pass", "seconds": 9.63, "utc": "2026-12-23T11:33:42+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CEACAM1", "json_key": "sepsis_therapeutic", "status": "Pass", "seconds": 6.39, "utc": "2026-12-23T11:33:48+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CHUK", "json_key": "sepsis_biomarker_blood", "status": "Fail", "seconds": 2.52, "utc": "2026-12-23T11:33:51+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CHUK", "json_key": "sepsis_biomarker_clinic", "status": "Fail", "seconds": 2.75, "utc": "2026-12-23T11:33:53+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CHUK", "json_key": "sepsis_circulating_leukocytes_immune", "status": "Fail", "seconds": 2.03, "utc": "2026-12-23T11:33:55+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CHUK", "json_key": "sepsis_drug", "status": "Fail", "seconds": 1.84, "utc": "2026-12-23T11:33:57+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CHUK", "json_key": "sepsis_immune", "status": "Fail", "seconds": 1.67, "utc": "2026-12-23T11:33:59+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CHUK", "json_key": "sepsis_organ", "status": "Fail", "seconds": 1.69, "utc": "2026-12-23T11:34:01+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CHUK", "json_key": "sepsis_pathogenesis", "status": "Fail", "seconds": 2.2, "utc": "2026-12-23T11:34:03+00:00"}
+{"pass": "B", "call": "row", "gene_name": "CHUK", "json_key": "sepsis_therapeutic", "status": "Fail", "seconds": 1.84, "utc": "2026-12-23T11:34:05+00:00"}
+{"pass": "B", "call": "row", "gene_name": "HAMP", "json_key": "sepsis_biomarker_blood", "status": "Fail", "seconds": 3.46, "utc": "2026-12-23T11:34:08+00:00"}
+{"pass": "B", "call": "row", "gene_name": "HAMP", "json_key": "sepsis_biomarker_clinic", "status": "Pass", "seconds": 2.12, "utc": "2026-12-23T11:34:10+00:00"}
+{"pass": "B", "call": "row", "gene_name": "HAMP", "json_key": "sepsis_circulating_leukocytes_immune", "status": "Fail", "seconds": 3.5, "utc": "2026-12-23T11:34:14+00:00"}
+{"pass": "B", "call": "row", "gene_name": "HAMP", "json_key": "sepsis_drug", "status": "Fail", "seconds": 2.41, "utc": "2026-12-23T11:34:16+00:00"}
+{"pass": "B", "call": "row", "gene_name": "HAMP", "json_key": "sepsis_immune", "status": "Fail", "seconds": 2.77, "utc": "2026-12-23T11:34:19+00:00"}
+{"pass": "B", "call": "row", "gene_name": "HAMP", "json_key": "sepsis_organ", "status": "Fail", "seconds": 2.77, "utc": "2026-12-23T11:34:22+00:00"}
+{"pass": "B", "call": "row", "gene_name": "HAMP", "json_key": "sepsis_pathogenesis", "status": "Fail", "seconds": 1.84, "utc": "2026-12-23T11:34:24+00:00"}
+{"pass": "B", "call": "row", "gene_name": "HAMP", "json_key": "sepsis_therapeutic", "status": "Fail", "seconds": 2.43, "utc": "2026-12-23T11:34:26+00:00"}
+{"pass": "B", "call": "row", "gene_name": "HLA-DQB1", "json_key": "sepsis_biomarker_blood", "status": "Fail", "seconds": 2.47, "utc": "2026-12-23T11:34:28+00:00"}
+{"pass": "B", "call": "row", "gene_name": "HLA-DQB1", "json_key": "sepsis_biomarker_clinic", "status": "Fail", "seconds": 3.23, "utc": "2026-12-23T11:34:32+00:00"}
+{"pass": "B", "call": "row", "gene_name": "HLA-DQB1", "json_key": "sepsis_circulating_leukocytes_immune", "status": "Fail", "seconds": 2.55, "utc": "2026-12-23T11:34:34+00:00"}
+{"pass": "B", "call": "row", "gene_name": "HLA-DQB1", "json_key": "sepsis_drug", "status": "Fail", "seconds": 3.01, "utc": "2026-12-23T11:34:37+00:00"}
+{"pass": "B", "call": "row", "gene_name": "HLA-DQB1", "json_key": "sepsis_immune", "status": "Pass", "seconds": 7.06, "utc": "2026-12-23T11:34:44+00:00"}
+{"pass": "B", "call": "row", "gene_name": "HLA-DQB1", "json_key": "sepsis_organ", "status": "Fail", "seconds": 3.15, "utc": "2026-12-23T11:34:47+00:00"}
+{"pass": "B", "call": "row", "gene_name": "HLA-DQB1", "json_key": "sepsis_pathogenesis", "status": "Fail", "seconds": 2.6, "utc": "2026-12-23T11:34:50+00:00"}
+{"pass": "B", "call": "row", "gene_name": "HLA-DQB1", "json_key": "sepsis_therapeutic", "status": "Fail", "seconds": 3.31, "utc": "2026-12-23T11:34:53+00:00"}
+{"pass": "B", "call": "row", "gene_name": "IL1R2", "json_key": "sepsis_biomarker_blood", "status": "Pass", "seconds": 1.87, "utc": "2026-12-23T11:34:55+00:00"}
+{"pass": "B", "call": "row", "gene_name": "IL1R2", "json_key": "sepsis_biomarker_clinic", "status": "Pass", "seconds": 2.26, "utc": "2026-12-23T11:34:58+00:00"}
+{"pass": "B", "call": "row", "gene_name": "IL1R2", "json_key": "sepsis_circulating_leukocytes_immune", "status": "Pass", "seconds": 3.27, "utc": "2026-12-23T11:35:01+00:00"}
+{"pass": "B", "call": "row", "gene_name": "IL1R2", "json_key": "sepsis_drug", "status": "Fail", "seconds": 2.81, "utc": "2026-12-23T11:35:04+00:00"}
+{"pass": "B", "call": "row", "gene_name": "IL1R2", "json_key": "sepsis_immune", "status": "Pass", "seconds": 2.35, "utc": "2026-12-23T11:35:06+00:00"}
+{"pass": "B", "call": "row", "gene_name": "IL1R2", "json_key": "sepsis_organ", "status": "Fail", "seconds": 2.37, "utc": "2026-12-23T11:35:08+00:00"}
+{"pass": "B", "call": "row", "gene_name": "IL1R2", "json_key": "sepsis_pathogenesis", "status": "Pass", "seconds": 6.65, "utc": "2026-12-23T11:35:15+00:00"}
+{"pass": "B", "call": "row", "gene_name": "IL1R2", "json_key": "sepsis_therapeutic", "status": "Pass", "seconds": 3.73, "utc": "2026-12-23T11:35:19+00:00"}
+{"pass": "B", "call": "row", "gene_name": "ITGB2", "json_key": "sepsis_biomarker_blood", "status": "Fail", "seconds": 2.01, "utc": "2026-12-23T11:35:21+00:00"}
+{"pass": "B", "call": "row", "gene_name": "ITGB2", "json_key": "sepsis_biomarker_clinic", "status": "Fail", "seconds": 1.81, "utc": "2026-12-23T11:35:23+00:00"}
+{"pass": "B", "call": "row", "gene_name": "ITGB2", "json_key": "sepsis_circulating_leukocytes_immune", "status": "Pass", "seconds": 3.05, "utc": "2026-12-23T11:35:26+00:00"}
+{"pass": "B", "call": "row", "gene_name": "ITGB2", "json_key": "sepsis_drug", "status": "Fail", "seconds": 2.28, "utc": "2026-12-23T11:35:28+00:00"}
+{"pass": "B", "call": "row", "gene_name": "ITGB2", "json_key": "sepsis_immune", "status": "Pass", "seconds": 3.68, "utc": "2026-12-23T11:35:32+00:00"}
+{"pass": "B", "call": "row", "gene_name": "ITGB2", "json_key": "sepsis_organ", "status": "Pass", "seconds": 2.8, "utc": "2026-12-23T11:35:34+00:00"}
+{"pass": "B", "call": "row", "gene_name": "ITGB2", "json_key": "sepsis_pathogenesis", "status": "Pass", "seconds": 2.58, "utc": "2026-12-23T11:35:37+00:00"}
+{"pass": "B", "call": "row", "gene_name": "ITGB2", "json_key": "sepsis_therapeutic", "status": "Fail", "seconds": 2.75, "utc": "2026-12-23T11:35:40+00:00"}
+{"pass": "B", "call": "row", "gene_name": "OAS1", "json_key": "sepsis_biomarker_blood", "status": "Fail", "seconds": 3.5, "utc": "2026-12-23T11:35:43+00:00"}
+{"pass": "B", "call": "row", "gene_name": "OAS1", "json_key": "sepsis_biomarker_clinic", "status": "Fail", "seconds": 3.43, "utc": "2026-12-23T11:35:47+00:00"}
+{"pass": "B", "call": "row", "gene_name": "OAS1", "json_key": "sepsis_circulating_leukocytes_immune", "status": "Fail", "seconds": 1.55, "utc": "2026-12-23T11:35:48+00:00"}
+{"pass": "B", "call": "row", "gene_name": "OAS1", "json_key": "sepsis_drug", "status": "Fail", "seconds": 4.11, "utc": "2026-12-23T11:35:52+00:00"}
+{"pass": "B", "call": "row", "gene_name": "OAS1", "json_key": "sepsis_immune", "status": "Fail", "seconds": 2.54, "utc": "2026-12-23T11:35:55+00:00"}
+{"pass": "B", "call": "row", "gene_name": "OAS1", "json_key": "sepsis_organ", "status": "Fail", "seconds": 3.7, "utc": "2026-12-23T11:35:59+00:00"}
+{"pass": "B", "call": "row", "gene_name": "OAS1", "json_key": "sepsis_pathogenesis", "status": "Pass", "seconds": 5.04, "utc": "2026-12-23T11:36:04+00:00"}
+{"pass": "B", "call": "row", "gene_name": "OAS1", "json_key": "sepsis_therapeutic", "status": "Pass", "seconds": 7.36, "utc": "2026-12-23T11:36:11+00:00"}
+{"pass": "B", "call": "row", "gene_name": "PIK3CG", "json_key": "sepsis_biomarker_blood", "status": "Fail", "seconds": 2.55, "utc": "2026-12-23T11:36:14+00:00"}
+{"pass": "B", "call": "row", "gene_name": "PIK3CG", "json_key": "sepsis_biomarker_clinic", "status": "Fail", "seconds": 2.5, "utc": "2026-12-23T11:36:16+00:00"}
+{"pass": "B", "call": "row", "gene_name": "PIK3CG", "json_key": "sepsis_circulating_leukocytes_immune", "status": "Fail", "seconds": 2.48, "utc": "2026-12-23T11:36:19+00:00"}
+{"pass": "B", "call": "row", "gene_name": "PIK3CG", "json_key": "sepsis_drug", "status": "Pass", "seconds": 3.95, "utc": "2026-12-23T11:36:23+00:00"}
+{"pass": "B", "call": "row", "gene_name": "PIK3CG", "json_key": "sepsis_immune", "status": "Fail", "seconds": 2.52, "utc": "2026-12-23T11:36:25+00:00"}
+{"pass": "B", "call": "row", "gene_name": "PIK3CG", "json_key": "sepsis_organ", "status": "Pass", "seconds": 2.16, "utc": "2026-12-23T11:36:27+00:00"}
+{"pass": "B", "call": "row", "gene_name": "PIK3CG", "json_key": "sepsis_pathogenesis", "status": "Pass", "seconds": 3.95, "utc": "2026-12-23T11:36:31+00:00"}
+{"pass": "B", "call": "row", "gene_name": "PIK3CG", "json_key": "sepsis_therapeutic", "status": "Pass", "seconds": 3.14, "utc": "2026-12-23T11:36:34+00:00"}
+{"pass": "B", "call": "row", "gene_name": "PON1", "json_key": "sepsis_biomarker_blood", "status": "Fail", "seconds": 2.1, "utc": "2026-12-23T11:36:36+00:00"}
+{"pass": "B", "call": "row", "gene_name": "PON1", "json_key": "sepsis_biomarker_clinic", "status": "Fail", "seconds": 2.26, "utc": "2026-12-23T11:36:39+00:00"}
+{"pass": "B", "call": "row", "gene_name": "PON1", "json_key": "sepsis_circulating_leukocytes_immune", "status": "Fail", "seconds": 3.04, "utc": "2026-12-23T11:36:42+00:00"}
+{"pass": "B", "call": "row", "gene_name": "PON1", "json_key": "sepsis_drug", "status": "Fail", "seconds": 1.51, "utc": "2026-12-23T11:36:43+00:00"}
+{"pass": "B", "call": "row", "gene_name": "PON1", "json_key": "sepsis_immune", "status": "Fail", "seconds": 2.37, "utc": "2026-12-23T11:36:46+00:00"}
+{"pass": "B", "call": "row", "gene_name": "PON1", "json_key": "sepsis_organ", "status": "Fail", "seconds": 3.29, "utc": "2026-12-23T11:36:49+00:00"}
+{"pass": "B", "call": "row", "gene_name": "PON1", "json_key": "sepsis_pathogenesis", "status": "Fail", "seconds": 3.95, "utc": "2026-12-23T11:36:53+00:00"}
+{"pass": "B", "call": "row", "gene_name": "PON1", "json_key": "sepsis_therapeutic", "status": "Fail", "seconds": 2.58, "utc": "2026-12-23T11:36:56+00:00"}
+{"pass": "B", "call": "row", "gene_name": "S100A9", "json_key": "sepsis_biomarker_blood", "status": "Pass", "seconds": 3.25, "utc": "2026-12-23T11:36:59+00:00"}
+{"pass": "B", "call": "row", "gene_name": "S100A9", "json_key": "sepsis_biomarker_clinic", "status": "Fail", "seconds": 2.16, "utc": "2026-12-23T11:37:01+00:00"}
+{"pass": "B", "call": "row", "gene_name": "S100A9", "json_key": "sepsis_circulating_leukocytes_immune", "status": "Fail", "seconds": 3.55, "utc": "2026-12-23T11:37:04+00:00"}
+{"pass": "B", "call": "row", "gene_name": "S100A9", "json_key": "sepsis_drug", "status": "Pass", "seconds": 1.42, "utc": "2026-12-23T11:37:06+00:00"}
+{"pass": "B", "call": "row", "gene_name": "S100A9", "json_key": "sepsis_immune", "status": "Pass", "seconds": 3.8, "utc": "2026-12-23T11:37:10+00:00"}
+{"pass": "B", "call": "row", "gene_name": "S100A9", "json_key": "sepsis_organ", "status": "Pass", "seconds": 2.04, "utc": "2026-12-23T11:37:12+00:00"}
+{"pass": "B", "call": "row", "gene_name": "S100A9", "json_key": "sepsis_pathogenesis", "status": "Pass", "seconds": 2.35, "utc": "2026-12-23T11:37:14+00:00"}
+{"pass": "B", "call": "row", "gene_name": "S100A9", "json_key": "sepsis_therapeutic", "status": "Pass", "seconds": 2.28, "utc": "2026-12-23T11:37:16+00:00"}
+{"pass": "B", "call": "row", "gene_name": "SERPING1", "json_key": "sepsis_biomarker_blood", "status": "Fail", "seconds": 2.38, "utc": "2026-12-23T11:37:19+00:00"}
+{"pass": "B", "call": "row", "gene_name": "SERPING1", "json_key": "sepsis_biomarker_clinic", "status": "Fail", "seconds": 1.65, "utc": "2026-12-23T11:37:20+00:00"}
+{"pass": "B", "call": "row", "gene_name": "SERPING1", "json_key": "sepsis_circulating_leukocytes_immune", "status": "Fail", "seconds": 1.58, "utc": "2026-12-23T11:37:22+00:00"}
+{"pass": "B", "call": "row", "gene_name": "SERPING1", "json_key": "sepsis_drug", "status": "Fail", "seconds": 2.22, "utc": "2026-12-23T11:37:24+00:00"}
+{"pass": "B", "call": "row", "gene_name": "SERPING1", "json_key": "sepsis_immune", "status": "Fail", "seconds": 2.1, "utc": "2026-12-23T11:37:26+00:00"}
+{"pass": "B", "call": "row", "gene_name": "SERPING1", "json_key": "sepsis_organ", "status": "Fail", "seconds": 2.46, "utc": "2026-12-23T11:37:29+00:00"}
+{"pass": "B", "call": "row", "gene_name": "SERPING1", "json_key": "sepsis_pathogenesis", "status": "Fail", "seconds": 1.65, "utc": "2026-12-23T11:37:30+00:00"}
+{"pass": "B", "call": "row", "gene_name": "SERPING1", "json_key": "sepsis_therapeutic", "status": "Fail", "seconds": 2.79, "utc": "2026-12-23T11:37:33+00:00"}
+{"pass": "B", "call": "row", "gene_name": "SIRT3", "json_key": "sepsis_biomarker_blood", "status": "Pass", "seconds": 4.95, "utc": "2026-12-23T11:37:38+00:00"}
+{"pass": "B", "call": "row", "gene_name": "SIRT3", "json_key": "sepsis_biomarker_clinic", "status": "Pass", "seconds": 2.29, "utc": "2026-12-23T11:37:41+00:00"}
+{"pass": "B", "call": "row", "gene_name": "SIRT3", "json_key": "sepsis_circulating_leukocytes_immune", "status": "Fail", "seconds": 3.59, "utc": "2026-12-23T11:37:44+00:00"}
+{"pass": "B", "call": "row", "gene_name": "SIRT3", "json_key": "sepsis_drug", "status": "Fail", "seconds": 2.55, "utc": "2026-12-23T11:37:47+00:00"}
+{"pass": "B", "call": "row", "gene_name": "SIRT3", "json_key": "sepsis_immune", "status": "Fail", "seconds": 3.31, "utc": "2026-12-23T11:37:50+00:00"}
+{"pass": "B", "call": "row", "gene_name": "SIRT3", "json_key": "sepsis_organ", "status": "Pass", "seconds": 2.08, "utc": "2026-12-23T11:37:52+00:00"}
+{"pass": "B", "call": "row", "gene_name": "SIRT3", "json_key": "sepsis_pathogenesis", "status": "Pass", "seconds": 2.34, "utc": "2026-12-23T11:37:54+00:00"}
+{"pass": "B", "call": "row", "gene_name": "SIRT3", "json_key": "sepsis_therapeutic", "status": "Fail", "seconds": 2.22, "utc": "2026-12-23T11:37:57+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TLR6", "json_key": "sepsis_biomarker_blood", "status": "Fail", "seconds": 3.31, "utc": "2026-12-23T11:38:00+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TLR6", "json_key": "sepsis_biomarker_clinic", "status": "Fail", "seconds": 2.67, "utc": "2026-12-23T11:38:03+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TLR6", "json_key": "sepsis_circulating_leukocytes_immune", "status": "Fail", "seconds": 1.59, "utc": "2026-12-23T11:38:04+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TLR6", "json_key": "sepsis_drug", "status": "Pass", "seconds": 7.04, "utc": "2026-12-23T11:38:11+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TLR6", "json_key": "sepsis_immune", "status": "Fail", "seconds": 3.02, "utc": "2026-12-23T11:38:14+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TLR6", "json_key": "sepsis_organ", "status": "Fail", "seconds": 2.05, "utc": "2026-12-23T11:38:16+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TLR6", "json_key": "sepsis_pathogenesis", "status": "Fail", "seconds": 1.9, "utc": "2026-12-23T11:38:18+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TLR6", "json_key": "sepsis_therapeutic", "status": "Fail", "seconds": 1.29, "utc": "2026-12-23T11:38:20+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TNFRSF12A", "json_key": "sepsis_biomarker_blood", "status": "Fail", "seconds": 2.07, "utc": "2026-12-23T11:38:22+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TNFRSF12A", "json_key": "sepsis_biomarker_clinic", "status": "Pass", "seconds": 1.67, "utc": "2026-12-23T11:38:23+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TNFRSF12A", "json_key": "sepsis_circulating_leukocytes_immune", "status": "Fail", "seconds": 1.97, "utc": "2026-12-23T11:38:25+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TNFRSF12A", "json_key": "sepsis_drug", "status": "Fail", "seconds": 2.44, "utc": "2026-12-23T11:38:28+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TNFRSF12A", "json_key": "sepsis_immune", "status": "Fail", "seconds": 2.17, "utc": "2026-12-23T11:38:30+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TNFRSF12A", "json_key": "sepsis_organ", "status": "Fail", "seconds": 2.17, "utc": "2026-12-23T11:38:32+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TNFRSF12A", "json_key": "sepsis_pathogenesis", "status": "Pass", "seconds": 1.43, "utc": "2026-12-23T11:38:34+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TNFRSF12A", "json_key": "sepsis_therapeutic", "status": "Pass", "seconds": 5.67, "utc": "2026-12-23T11:38:39+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TRPM2", "json_key": "sepsis_biomarker_blood", "status": "Fail", "seconds": 2.33, "utc": "2026-12-23T11:38:42+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TRPM2", "json_key": "sepsis_biomarker_clinic", "status": "Pass", "seconds": 5.69, "utc": "2026-12-23T11:38:47+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TRPM2", "json_key": "sepsis_circulating_leukocytes_immune", "status": "Pass", "seconds": 21.09, "utc": "2026-12-23T11:39:08+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TRPM2", "json_key": "sepsis_drug", "status": "Fail", "seconds": 2.75, "utc": "2026-12-23T11:39:11+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TRPM2", "json_key": "sepsis_immune", "status": "Pass", "seconds": 2.36, "utc": "2026-12-23T11:39:13+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TRPM2", "json_key": "sepsis_organ", "status": "Pass", "seconds": 21.59, "utc": "2026-12-23T11:39:35+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TRPM2", "json_key": "sepsis_pathogenesis", "status": "Pass", "seconds": 2.34, "utc": "2026-12-23T11:39:37+00:00"}
+{"pass": "B", "call": "row", "gene_name": "TRPM2", "json_key": "sepsis_therapeutic", "status": "Pass", "seconds": 3.9, "utc": "2026-12-23T11:39:41+00:00"}
+{"pass": "B", "call": "row", "gene_name": "VIM", "json_key": "sepsis_biomarker_blood", "status": "Fail", "seconds": 3.1, "utc": "2026-12-23T11:39:44+00:00"}
+{"pass": "B", "call": "row", "gene_name": "VIM", "json_key": "sepsis_biomarker_clinic", "status": "Fail", "seconds": 2.16, "utc": "2026-12-23T11:39:47+00:00"}
+{"pass": "B", "call": "row", "gene_name": "VIM", "json_key": "sepsis_circulating_leukocytes_immune", "status": "Pass", "seconds": 2.53, "utc": "2026-12-23T11:39:49+00:00"}
+{"pass": "B", "call": "row", "gene_name": "VIM", "json_key": "sepsis_drug", "status": "Fail", "seconds": 5.71, "utc": "2026-12-23T11:39:55+00:00"}
+{"pass": "B", "call": "row", "gene_name": "VIM", "json_key": "sepsis_immune", "status": "Pass", "seconds": 2.02, "utc": "2026-12-23T11:39:57+00:00"}
+{"pass": "B", "call": "row", "gene_name": "VIM", "json_key": "sepsis_organ", "status": "Pass", "seconds": 2.42, "utc": "2026-12-23T11:39:59+00:00"}
+{"pass": "B", "call": "row", "gene_name": "VIM", "json_key": "sepsis_pathogenesis", "status": "Pass", "seconds": 2.56, "utc": "2026-12-23T11:40:02+00:00"}
+{"pass": "B", "call": "row", "gene_name": "VIM", "json_key": "sepsis_therapeutic", "status": "Pass", "seconds": 1.83, "utc": "2026-12-23T11:40:04+00:00"}

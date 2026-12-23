@@ -1,0 +1,30 @@
+{
+  "pipeline": "baseline_khan_sepsis",
+  "run": "2026-12_gptoss120b_openrouter_609",
+  "status": "partial: naive complete (4,872 rows); hybrid stopped after 120 genes (947 rows)",
+  "record_date_utc": "2026-12-09T17:45:19+00:00",
+  "platform": "Kaggle, 2x T4; task model through OpenRouter (Groq fallback available)",
+  "upstream_repo": "https://github.com/taushifkhan/llm-geneprioritization-framework",
+  "upstream_commit": "4d14ac7f89d684b3523b9c4b0496b13614f458e2",
+  "task_model": "openai/gpt-oss-120b",
+  "providers_seen": ["BaseTen", "Together", "Crusoe", "PrimeIntellect", "Google", "AkashML", "Near AI", "CoreWeave", "DeepInfra", "Parasail", "SiliconFlow", "Groq", "Cerebras"],
+  "judge": "phi4 via Ollama (one server per T4)",
+  "settings": {"naive_temperature": 0.1, "retriever_top_k": 25, "rerank_top_k": 5, "rerank_top_k_note": "repo value; the paper says 10"},
+  "naive_usage": {"calls": 4872, "prompt_tokens": 2518631, "completion_tokens": 3818283, "mean_seconds_per_call": 3.92, "parallel_calls": 4},
+  "hybrid_timing": {"rows": 947, "minutes": 132.3, "seconds_per_row": 8.4},
+  "openrouter_spend_usd": 4.446,
+  "hybrid_stop_cause": "a ReadTimeout on one chunk, then every later chunk on both GPUs failed with 'NotImplementedError: Cannot copy out of meta tensor' (376 chunk failures; first at chunk CMPK2-CSF3). Root cause not yet confirmed in the upstream code.",
+  "known_issues": [
+    "Naive column empty in hybrid_rows_gptoss120b.csv: the notebook's loader reads key 'score'; the result files store the naive score under another key",
+    "Hybrid token count reported as 0: the counter looks in hybrid_<tag>/ but the result folders are hybrid_<tag>_gpu0/ and _gpu1/",
+    "The 'usd' column in the notebook's cost table uses placeholder prices; use openrouter_spend_usd",
+    "Model-written PubMed IDs look fabricated; do not use as evidence (see the PDF report)",
+    "The notebook's run-record note mentions GPT-4o; it was carried over from the five-gene test and does not apply to this run"
+  ],
+  "files": {
+    "609-gene-panel-run.ipynb": "Kaggle notebook with saved outputs",
+    "naive_gptoss120b.csv": "4,872 naive rows (originally 'naive_gptoss120b (1).csv')",
+    "hybrid_rows_gptoss120b.csv": "947 hybrid rows (a byte-identical duplicate was deleted)",
+    "OpenRouter baseline run GPT OSS 120B on the 609-gene sepsis set.pdf": "analysis report, 23 December 2026"
+  }
+}
