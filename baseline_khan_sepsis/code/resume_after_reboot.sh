@@ -18,6 +18,16 @@ pgrep -f "[f]ull609_chain.sh" >/dev/null && { echo "chain already running"; exit
 for i in $(seq 1 60); do nvidia-smi >/dev/null 2>&1 && curl -s -m 5 https://huggingface.co >/dev/null && break; sleep 10; done
 nvidia-smi --query-gpu=memory.used,memory.total --format=csv,noheader
 
+# Qwen needs ~15.5 GB with every layer on the GPU. Other users' services can start at boot and hold
+# the GPU, so wait (checking every 2 min, up to 48 h) until at least 16 GB is free instead of failing.
+for i in $(seq 1 1440); do
+  free=$(nvidia-smi --query-gpu=memory.free --format=csv,noheader,nounits | head -1)
+  [ "${free:-0}" -ge 16000 ] && break
+  [ $((i % 15)) -eq 1 ] && echo "$(date -u +%FT%TZ) waiting for GPU memory: ${free} MiB free; holders: $(nvidia-smi --query-compute-apps=pid,used_memory --format=csv,noheader | tr '\n' ' ')"
+  sleep 120
+done
+echo "$(date -u +%FT%TZ) GPU free: ${free} MiB"
+
 # a power cut can leave a half-written result file; remove unreadable ones so they are redone
 "$BASE/venv/bin/python" - "$RUN/hybrid_pkl" <<'EOF'
 import glob, os, pickle, sys
