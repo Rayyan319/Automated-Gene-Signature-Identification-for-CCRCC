@@ -1,0 +1,5 @@
+.env
+runs/
+data/chroma/
+__pycache__/
+*.egg-info/
