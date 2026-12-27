@@ -10,8 +10,6 @@ baseline_khan_sepsis/upstream/
 ccrcc_signature/reference/
 # derived from the authors' unlicensed data; regenerate with code/export_authors_rows.py
 baseline_khan_sepsis/runs/authors_reference/
-# not part of the reproduction yet
-ccrcc_signature/
 docs/
 *.pdf
 !baseline_khan_sepsis/runs/**/*.pdf
