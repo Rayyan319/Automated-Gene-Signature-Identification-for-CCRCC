@@ -1,0 +1,10 @@
+langchain-core
+langchain-openai
+langchain-chroma
+langchain-huggingface
+pandas
+numpy
+scipy
+statsmodels
+pydantic
+pytest

@@ -1,0 +1,26 @@
+[project]
+name = "ccrcc-agent"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "langchain-core",
+    "langchain-openai",
+    "langchain-chroma",
+    "langchain-huggingface",
+    "pandas",
+    "numpy",
+    "scipy",
+    "statsmodels",
+    "pydantic",
+    "pytest",
+]
+
+[project.scripts]
+ccrcc-agent = "ccrcc_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
